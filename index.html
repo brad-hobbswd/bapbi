@@ -9,13 +9,9 @@
 <style>
 :root{--navy:#062b59;--blue:#0755a0;--cyan:#00a9dc;--lime:#a8e500;--ink:#092b52;--pale:#eaf6fc;--white:#fff}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font-family:Arial,Helvetica,sans-serif;background:#fff}a{text-decoration:none;color:inherit}.topline{height:7px;background:linear-gradient(90deg,var(--navy),var(--cyan),var(--lime),var(--cyan),var(--navy))}
-.masthead{position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 0%,#fff 0,#eef8ff 52%,#d9effb 100%);border-bottom:5px solid var(--navy)}
-.masthead:before,.masthead:after{content:"";position:absolute;left:-5%;width:110%;height:85px;border-radius:50%;pointer-events:none}
-.masthead:before{top:-60px;border-bottom:13px solid var(--cyan);box-shadow:0 10px 0 var(--lime),0 18px 0 var(--blue)}
-.masthead:after{bottom:-74px;border-top:12px solid var(--lime);box-shadow:0 -10px 0 var(--cyan),0 -18px 0 var(--blue)}
-.banner-inner{width:min(1500px,100%);margin:auto;padding:22px clamp(16px,4vw,55px) 20px;display:grid;grid-template-columns: minmax(170px, .72fr) minmax(0,2fr);align-items:center;gap:24px;position:relative;z-index:1}
-.logo-wrap{display:flex;justify-content:center;align-items:center}.logo-wrap img{width:min(100%,280px);height:auto;max-height:230px;object-fit:contain;filter:drop-shadow(0 5px 5px #092b5220)}
-.brand-copy{text-align:center}.brand-copy h1{font:900 clamp(2.6rem,6vw,5.7rem)/.92 Georgia,'Times New Roman',serif;letter-spacing:-.045em;color:#061d3e;margin:0;text-shadow:0 2px 0 #fff}.brand-copy .subtitle{font-size:clamp(.95rem,2.1vw,1.7rem);font-weight:800;letter-spacing:.16em;color:var(--navy);margin:9px 0 8px}.institute-ribbon{display:inline-block;background:linear-gradient(90deg,#07356e,#0756a6);color:var(--lime);font-size:clamp(1.15rem,3vw,2.45rem);font-weight:900;font-style:italic;letter-spacing:.07em;padding:5px 26px;transform:skew(-8deg);box-shadow:0 4px 0 #9acb00}.tagline{font-size:clamp(.85rem,1.7vw,1.35rem);font-style:italic;font-weight:700;color:#082c5b;margin:16px 0 0}.tagline b{color:#60a900;padding:0 12px}
+.masthead{width:100%;margin:0;padding:0;background:#fff;line-height:0;border-bottom:5px solid var(--navy);overflow:hidden}
+.banner-inner{width:100%;margin:0;padding:0;display:block;line-height:0}
+.banner-inner img{display:block;width:100%;height:auto;max-height:none;object-fit:contain;margin:0;padding:0}
 nav{background:linear-gradient(180deg,#0a376d,#041e40);color:white;box-shadow:0 5px 14px #061e3d40;position:relative;z-index:10}.nav-inner{width:min(1450px,100%);margin:auto;display:flex;align-items:stretch;justify-content:space-between;min-height:58px}.nav-inner a{display:flex;align-items:center;justify-content:center;padding:15px clamp(9px,1.5vw,22px);font-size:clamp(.76rem,1vw,.96rem);font-weight:800;text-transform:uppercase;white-space:nowrap;transition:.18s}.nav-inner a:hover,.nav-inner a.active{background:var(--lime);color:#08284e}.menu-toggle{display:none}
 .shortcuts{background:linear-gradient(#fff,#f4faff);border-bottom:1px solid #d6e7f0}.shortcut-grid{width:min(1380px,96%);margin:auto;display:grid;grid-template-columns:repeat(6,1fr);padding:22px 0 20px}.shortcut{min-width:0;display:flex;flex-direction:column;align-items:center;text-align:center;padding:7px 12px;border-right:1px solid #a9c2d2;position:relative;transition:.2s}.shortcut:last-child{border:0}.shortcut:after{content:"";height:5px;width:72px;background:var(--lime);border-radius:100%;margin-top:11px;box-shadow:0 3px 0 #dff3a5}.shortcut:hover{transform:translateY(-3px)}.shortcut svg{width:56px;height:56px;stroke:var(--navy);fill:none;stroke-width:2.8;stroke-linecap:round;stroke-linejoin:round;margin-bottom:7px}.shortcut strong{font-size:clamp(.8rem,1.2vw,1.08rem);font-weight:900;color:#061e43;text-transform:uppercase;line-height:1.15}
 main{background:#fff}.welcome{padding:62px 20px 58px;text-align:center;background:linear-gradient(180deg,#f6fbfe,#fff)}.eyebrow{font-weight:900;letter-spacing:.18em;color:#0783b9;text-transform:uppercase;font-size:.78rem}.welcome h2{font:700 clamp(2rem,4vw,3.3rem) Georgia,serif;color:var(--navy);margin:13px 0}.welcome h2 span{color:#69a900}.welcome p{max-width:850px;margin:0 auto;color:#4f657a;font-size:1.08rem;line-height:1.75}.welcome-actions{display:flex;justify-content:center;gap:13px;flex-wrap:wrap;margin-top:25px}.btn{padding:13px 23px;border-radius:4px;background:var(--blue);color:#fff;font-weight:800}.btn.secondary{background:#fff;color:var(--navy);border:2px solid var(--blue)}
@@ -29,13 +25,7 @@ footer{background:#06264d;color:#e8f4fc;padding:28px 20px;text-align:center;bord
 <div class="topline"></div>
 <header class="masthead">
  <div class="banner-inner">
-  <div class="logo-wrap"><img src="assets/images/13C66CE4-8531-4E87-AFD9-91BA1F334CF0.png" alt="Bethesda Apostolic Pentecostal Bible Institute homepage banner"></div>
-  <div class="brand-copy">
-   <h1>BETHESDA</h1>
-   <div class="subtitle">APOSTOLIC PENTECOSTAL</div>
-   <div class="institute-ribbon">BIBLE INSTITUTE</div>
-   <p class="tagline">Equipping Believers <b>|</b> Establishing Truth <b>|</b> Empowering Ministry</p>
-  </div>
+  <img src="assets/images/13C66CE4-8531-4E87-AFD9-91BA1F334CF0.png" alt="Bethesda Apostolic Pentecostal Bible Institute banner: Equipping Believers, Building Leaders, Advancing the Kingdom">
  </div>
 </header>
 <nav aria-label="Main navigation"><div class="nav-inner">
