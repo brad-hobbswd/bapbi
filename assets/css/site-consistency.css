@@ -66,3 +66,11 @@ footer.bapbi-footer{display:block!important;width:100%;margin:0!important;paddin
 .bapbi-footer .bapbi-footer-bottom{grid-column:1/-1;border-top:1px solid #ffffff30;margin-top:8px;padding-top:17px;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;color:#c5d9e9;font-size:.78rem}
 @media(max-width:760px){.bapbi-footer .bapbi-footer-inner{grid-template-columns:1fr 1fr;gap:25px;padding:32px 0 16px}.bapbi-footer .bapbi-footer-brand{grid-column:1/-1}.bapbi-footer .bapbi-footer-bottom{grid-column:1/-1}}
 @media(max-width:480px){.bapbi-footer .bapbi-footer-inner{grid-template-columns:1fr;gap:21px}.bapbi-footer .bapbi-footer-brand{grid-column:auto}.bapbi-footer .bapbi-footer-bottom{grid-column:auto;display:block}.bapbi-footer .bapbi-footer-bottom span{display:block;margin-top:6px}.bapbi-footer .bapbi-footer-logo{width:76px;height:76px;flex-basis:76px}.bapbi-footer .bapbi-footer-links{grid-template-columns:1fr 1fr}}
+
+/* About dropdown: Our Beliefs */
+header nav .bapbi-about-menu{position:relative;display:flex;flex:1 1 auto;align-items:stretch;justify-content:center}
+header nav .bapbi-about-menu>a{width:100%}
+header nav .bapbi-about-submenu{display:none;position:absolute;z-index:60;top:100%;left:0;min-width:190px;background:#062b59;box-shadow:0 10px 24px #00152d35;border-top:4px solid #a8e500}
+header nav .bapbi-about-submenu a{display:flex!important;justify-content:flex-start!important;min-height:44px!important;width:100%;padding:12px 17px!important;white-space:nowrap;color:#fff}
+header nav .bapbi-about-menu:hover .bapbi-about-submenu,header nav .bapbi-about-menu:focus-within .bapbi-about-submenu{display:block}
+@media(max-width:900px){header nav .bapbi-about-menu{display:block}header nav .bapbi-about-submenu{position:static;min-width:0;box-shadow:none;border-top:0;background:#0a376d}header nav .bapbi-about-menu:hover .bapbi-about-submenu,header nav .bapbi-about-menu:focus-within .bapbi-about-submenu{display:block}header nav .bapbi-about-submenu a{justify-content:center!important;white-space:normal}}
