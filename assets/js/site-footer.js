@@ -13,7 +13,8 @@ document.addEventListener("DOMContentLoaded",()=>{
   about.parentNode.insertBefore(menu,about);
   menu.append(about,sub);
  });
-\n const old=document.querySelector("footer");
+
+ const old=document.querySelector("footer");
  if(!old)return;
  old.className="bapbi-footer";
  old.innerHTML=`
