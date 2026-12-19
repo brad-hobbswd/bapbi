@@ -1,6 +1,19 @@
 /* Shared BAPBI footer: one source of truth for every page */
 document.addEventListener("DOMContentLoaded",()=>{
- const old=document.querySelector("footer");
+
+ // Place Our Beliefs beneath About in the primary navigation.
+ document.querySelectorAll("nav").forEach(nav=>{
+  const about=[...nav.querySelectorAll("a")].find(a=>a.getAttribute("href")==="about.html");
+  if(!about || about.closest(".bapbi-about-menu"))return;
+  const menu=document.createElement("div");
+  menu.className="bapbi-about-menu";
+  const sub=document.createElement("div");
+  sub.className="bapbi-about-submenu";
+  sub.innerHTML='<a href="beliefs.html">Our Beliefs</a>';
+  about.parentNode.insertBefore(menu,about);
+  menu.append(about,sub);
+ });
+\n const old=document.querySelector("footer");
  if(!old)return;
  old.className="bapbi-footer";
  old.innerHTML=`
