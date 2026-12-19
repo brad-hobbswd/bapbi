@@ -32,6 +32,7 @@
  const renderSharedChrome=()=>{
   addFavicon();
   addStyles();
+  if(!document.querySelector('script[data-bapbi-search]')){const s=document.createElement("script");s.src="assets/js/search.js";s.defer=true;s.dataset.bapbiSearch="true";document.body.append(s);}
   const current=(location.pathname.split("/").pop()||"index.html").toLowerCase();
   document.querySelectorAll("header nav, .site-header nav, body > nav, .masthead + nav").forEach(nav=>{
    if(nav.closest("footer")) return;
@@ -48,6 +49,11 @@
     if(selected){a.classList.add("active");a.setAttribute("aria-current","page");}
     inner.append(a);
    });
+   const search=document.createElement("button");
+   search.type="button";search.className="bapbi-search-trigger";search.setAttribute("aria-label","Search the BAPBI website");
+   search.innerHTML='<span aria-hidden="true">⌕</span><span>Search</span>';
+   search.addEventListener("click",()=>window.dispatchEvent(new Event("bapbi:open-search")));
+   inner.append(search);
    nav.append(inner);
   });
   let footer=document.querySelector("footer");
