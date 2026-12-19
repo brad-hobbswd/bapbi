@@ -58,6 +58,11 @@ header,.site-header{background:#fff;box-shadow:0 5px 16px #062b5920}
 footer{background:linear-gradient(135deg,#041b38,#07366b 58%,#07558b);border-top:6px solid var(--lime);color:#eaf6fc}
 @media(max-width:900px){.header-inner{min-height:82px}.identity img{width:68px;height:68px}.nav-inner{flex-wrap:wrap;justify-content:center}.nav-inner a{padding:12px 9px}}
 @media(max-width:760px){.header-inner{min-height:76px}.identity img{width:62px;height:62px}.identity-copy strong{font-size:1.02rem}.identity-copy small{font-size:.48rem;letter-spacing:.04em;line-height:1.35}.hero,.page-hero{padding:48px 0}.section{padding:46px 0}.nav-inner{display:none;align-items:stretch;flex-direction:column;width:100%;gap:0;padding:5px 4% 14px}.nav-inner.open{display:flex}.nav-inner a{justify-content:flex-start;padding:11px 12px;border-top:1px solid #ffffff20;font-size:.82rem}}
+/* Keep course navigation visible on mobile where no menu toggle is used */
+@media(max-width:760px){
+ .nav-inner{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));width:100%;padding:6px 4%;gap:2px}
+ .nav-inner a{justify-content:center;text-align:center;white-space:normal;padding:10px 7px;font-size:.7rem}
+}
 </style>
 </head><body><div class="topline"></div>
 <header><div class="header-inner"><a class="identity" href="index.html"><img src="assets/images/72AF1824-7EE2-475B-BFF0-A511C5779FD7.png" alt="BAPBI logo"><span class="identity-copy"><strong>Bethesda Apostolic</strong><strong>Pentecostal Bible Institute</strong><small>EQUIPPING BELIEVERS • BUILDING LEADERS • ADVANCING THE KINGDOM</small></span></a></div>
