@@ -20,7 +20,33 @@
 @media(max-width:760px){.head{width:92%;min-height:76px}.brand img{width:60px;height:60px;flex-basis:60px}.brand strong{font-size:1rem}.brand small{font-size:.48rem;line-height:1.4}.toggle{display:block}.navinner{display:none;flex-direction:column;padding:6px 4% 12px}.navinner.open{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.navinner a{padding:11px 6px;border-top:1px solid #ffffff20}}
 @media(max-width:420px){.brand{gap:8px}.brand img{width:54px;height:54px;flex-basis:54px}.brand strong{font-size:.93rem}.brand small{font-size:.42rem;letter-spacing:.03em}}
 
-</style></head><body><div class="topline"></div><header class="header"><div class="head"><a class="brand" href="index.html"><img src="assets/images/72AF1824-7EE2-475B-BFF0-A511C5779FD7.png" alt="BAPBI logo"><span><strong>Bethesda Apostolic<br>Pentecostal Bible Institute</strong><small>EQUIPPING BELIEVERS • BUILDING LEADERS • ADVANCING THE KINGDOM</small></span></a><button class="toggle" aria-label="Toggle navigation" aria-expanded="false" onclick="const n=document.getElementById('navlinks');n.classList.toggle('open');this.setAttribute('aria-expanded',n.classList.contains('open'))">☰</button></div><nav class="nav" aria-label="Main navigation"><div class="navinner" id="navlinks"><a href="index.html">Home</a><a href="about.html">About BAPBI</a><a href="curriculum.html">Academics</a><a href="courses.html">Courses</a><a href="leadership.html">Faculty</a><a href="student-portal.html">Student Portal</a><a href="schedule.html" class="active" aria-current="page">Calendar</a><a href="enrollment.html">Admissions</a><a href="resources.html">Resources</a><a href="contact.html">Contact & Connect</a></div></nav></header><section class="hero"><div class="wrap"><span class="eyebrow">Bethesda Tabernacle · BAPBI</span><h1>Church & Institute <span style="color:#65a900">Calendar.</span></h1><p>Gather throughout the week for prayer, worship, Bible study, fellowship, and spiritual growth. The calendar automatically displays the current month.</p></div></section>
+
+/* Canonical BAPBI navigation shared across interior pages */
+.site-header{position:sticky;top:0;z-index:100;background:#fff;box-shadow:0 5px 16px #062b5920}
+.header-inner{width:min(1380px,94%);margin:0 auto;min-height:92px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.identity{display:flex;align-items:center;gap:13px;min-width:0;text-decoration:none}
+.identity img{width:76px;height:76px;flex:0 0 76px;object-fit:contain}
+.identity-copy{display:flex;flex-direction:column;line-height:1.12}
+.identity-copy strong{color:#062b59;font:900 1.2rem/1.12 Georgia,serif}
+.identity-copy small{display:block;color:#0755a0;font-size:.58rem;font-weight:900;letter-spacing:.07em;line-height:1.45;margin-top:6px}
+.menu-toggle{display:none;border:0;border-radius:4px;background:#a8e500;color:#062b59;padding:10px 14px;font-size:1.2rem;cursor:pointer}
+.navline{background:linear-gradient(180deg,#0a376d,#041e40)}
+.nav-inner{width:min(1450px,96%);margin:0 auto;display:flex;align-items:stretch;justify-content:center;flex-wrap:wrap;gap:0}
+.nav-inner>a{display:flex;align-items:center;justify-content:center;flex:1 1 auto;min-height:54px;padding:12px clamp(7px,1vw,15px);color:#fff;text-decoration:none;text-align:center;white-space:nowrap;line-height:1.25;font-size:.78rem;font-weight:800;text-transform:uppercase}
+.nav-inner>a:hover,.nav-inner>a.active{background:#a8e500;color:#062b59}
+@media(max-width:900px){.nav-inner{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:100%}.nav-inner>a{white-space:normal;min-height:46px}}
+@media(max-width:760px){.header-inner{width:92%;min-height:78px}.identity img{width:62px;height:62px;flex-basis:62px}.identity-copy strong{font-size:1.05rem}.identity-copy small{font-size:.48rem;letter-spacing:.04em}.menu-toggle{display:block}.navline:not(.open){display:none}.navline.open{display:block}.nav-inner{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:100%}.nav-inner>a{white-space:normal;padding:11px 6px;border-top:1px solid #ffffff20}}
+@media(max-width:420px){.identity{gap:8px}.identity img{width:54px;height:54px;flex-basis:54px}.identity-copy strong{font-size:.93rem}.identity-copy small{font-size:.42rem}}
+
+</style></head><body><div class="topline"></div><header class="site-header">
+<div class="header-inner">
+<a class="identity" href="index.html" aria-label="Bethesda Apostolic Pentecostal Bible Institute home"><img src="assets/images/72AF1824-7EE2-475B-BFF0-A511C5779FD7.png" alt="Bethesda Apostolic Pentecostal Bible Institute circular logo"><span class="identity-copy"><strong>Bethesda Apostolic</strong><strong>Pentecostal Bible Institute</strong><small>EQUIPPING BELIEVERS • BUILDING LEADERS • ADVANCING THE KINGDOM</small></span></a>
+<button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false" onclick="const n=document.getElementById('mainnav');n.classList.toggle('open');this.setAttribute('aria-expanded',n.classList.contains('open'))">☰</button>
+</div>
+<nav class="navline" id="mainnav" aria-label="Main navigation"><div class="nav-inner">
+<a href="index.html">Home</a><a href="about.html" >About BAPBI</a><a href="curriculum.html">Academics</a><a href="courses.html">Courses</a><a href="leadership.html">Faculty</a><a href="student-portal.html">Student Portal</a><a href="schedule.html" class="active" aria-current="page">Calendar</a><a href="enrollment.html">Admissions</a><a href="resources.html">Resources</a><a href="contact.html">Contact &amp; Connect</a>
+</div></nav>
+</header><section class="hero"><div class="wrap"><span class="eyebrow">Bethesda Tabernacle · BAPBI</span><h1>Church & Institute <span style="color:#65a900">Calendar.</span></h1><p>Gather throughout the week for prayer, worship, Bible study, fellowship, and spiritual growth. The calendar automatically displays the current month.</p></div></section>
 <main class="wrap calendar-section">
 <div class="calendar-top"><div><span class="eyebrow">Monthly Schedule</span><h2 id="calendar-month-title">This Month at Bethesda</h2><p>Weekly gatherings and ministry events</p></div><span class="month-label" id="calendar-month-badge">Current Month</span></div>
 <div class="calendar-shell" aria-label="Monthly calendar of Bethesda Tabernacle and BAPBI events"><div class="calendar-weekdays"><div>Sun</div><div>Mon</div><div>Tue</div><div>Wed</div><div>Thu</div><div>Fri</div><div>Sat</div></div><div class="calendar-days" id="calendar-days"></div></div>
