@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-19T21:09:42.045Z",
+  "updatedAt": "2026-12-19T23:20:27.162Z",
   "items": [
+    {
+      "id": "d00caa8",
+      "date": "2026-12-19T18:20:14-05:00",
+      "title": "Update leadership.html",
+      "summary": "Published updates to Leadership.",
+      "links": [
+        {
+          "url": "leadership.html",
+          "label": "Leadership"
+        }
+      ]
+    },
     {
       "id": "fcd0c24",
       "date": "2026-12-19T16:09:30-05:00",
