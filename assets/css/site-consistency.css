@@ -74,3 +74,24 @@ header nav .bapbi-about-submenu{display:none;position:absolute;z-index:60;top:10
 header nav .bapbi-about-submenu a{display:flex!important;justify-content:flex-start!important;min-height:44px!important;width:100%;padding:12px 17px!important;white-space:nowrap;color:#fff}
 header nav .bapbi-about-menu:hover .bapbi-about-submenu,header nav .bapbi-about-menu:focus-within .bapbi-about-submenu{display:block}
 @media(max-width:900px){header nav .bapbi-about-menu{display:block}header nav .bapbi-about-submenu{position:static;min-width:0;box-shadow:none;border-top:0;background:#0a376d}header nav .bapbi-about-menu:hover .bapbi-about-submenu,header nav .bapbi-about-menu:focus-within .bapbi-about-submenu{display:block}header nav .bapbi-about-submenu a{justify-content:center!important;white-space:normal}}
+
+
+/* Final site-wide navigation and page alignment normalization */
+nav .bapbi-about-menu{position:relative;display:flex;flex:1 1 auto;align-items:stretch;justify-content:center;min-width:0}
+nav .bapbi-about-menu>a{width:100%}
+nav .bapbi-about-submenu{display:none;position:absolute;z-index:100;top:100%;left:0;min-width:190px;background:#062b59;box-shadow:0 10px 24px #00152d35;border-top:4px solid #a8e500}
+nav .bapbi-about-submenu a{display:flex!important;justify-content:flex-start!important;min-height:44px!important;width:100%;padding:12px 17px!important;white-space:nowrap;color:#fff}
+nav .bapbi-about-menu:hover .bapbi-about-submenu,nav .bapbi-about-menu:focus-within .bapbi-about-submenu{display:block}
+main{max-width:100%;overflow-wrap:anywhere}
+main>section,main>article{max-width:100%}
+main .wrap,main .content-container,main .container,main .page-container,main .content-wrap{width:min(1120px,92%);margin-inline:auto}
+main img,main video,main iframe{height:auto;max-width:100%}
+main iframe{width:100%}
+main .grid,main .cards,main .card-grid,main .feature-grid{min-width:0}
+main .grid>*,main .cards>*,main .card-grid>*,main .feature-grid>*{min-width:0}
+@media(max-width:900px){
+ nav .bapbi-about-menu{display:block;min-width:0}
+ nav .bapbi-about-submenu{position:static;min-width:0;box-shadow:none;border-top:0;background:#0a376d}
+ nav .bapbi-about-menu:hover .bapbi-about-submenu,nav .bapbi-about-menu:focus-within .bapbi-about-submenu{display:block}
+ nav .bapbi-about-submenu a{justify-content:center!important;white-space:normal}
+}
