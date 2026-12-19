@@ -29,4 +29,44 @@ footer{padding-top:48px;padding-bottom:24px}
  .section{padding:48px 0}
 }
 
+
+/* BAPBI site-wide visual alignment */
+:root{--navy:#062b59;--blue:#0755a0;--cyan:#00a9dc;--lime:#a8e500;--ink:#203247;--muted:#64788a;--soft:#f1f8fc;--line:#d8e7ef}
+html{scroll-behavior:smooth}
+body{background:#fff;color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.7}
+header,.site-header{background:#fff;box-shadow:0 5px 16px #062b5920}
+.header-inner{width:min(1380px,94%);min-height:94px;margin-left:auto;margin-right:auto;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.identity{display:flex;align-items:center;gap:14px;min-width:0}
+.identity img{width:78px;height:78px;object-fit:contain;flex:none}
+.identity-copy{display:flex;flex-direction:column;line-height:1.1}
+.identity-copy strong{font-family:Georgia,'Times New Roman',serif;color:#061e43}
+.identity-copy small{color:var(--blue);font-weight:900;line-height:1.35}
+.navline{background:linear-gradient(180deg,#0a376d,#041e40);box-shadow:0 5px 14px #061e3d25}
+.nav-inner{width:min(1450px,96%);margin-left:auto;margin-right:auto;min-height:56px;display:flex;align-items:stretch;justify-content:space-between;gap:2px}
+.nav-inner a{display:flex;align-items:center;justify-content:center;padding:13px clamp(7px,1vw,16px);color:#fff;font-weight:800}
+.nav-inner a:hover,.nav-inner a.active{background:var(--lime);color:var(--navy)}
+.wrap{width:min(1120px,92%);margin-left:auto;margin-right:auto}
+.hero,.page-hero{padding:70px 0 64px;background:linear-gradient(115deg,#eaf6fc,#fff 55%,#e8f7fa);border-bottom:6px solid var(--lime)}
+.section{padding:64px 0}
+h1,h2,h3,h4{font-family:Georgia,'Times New Roman',serif;color:var(--navy);line-height:1.2}
+.eyebrow{color:#0783b9;font-weight:900;letter-spacing:.14em;text-transform:uppercase}
+footer{background:linear-gradient(135deg,#041b38,#07366b 58%,#07558b);border-top:6px solid var(--lime);color:#eaf6fc}
+@media(max-width:900px){
+ .header-inner{min-height:82px}
+ .identity img{width:68px;height:68px}
+ .nav-inner{flex-wrap:wrap;justify-content:center}
+ .nav-inner a{padding:12px 9px}
+}
+@media(max-width:760px){
+ .header-inner{min-height:76px}
+ .identity img{width:62px;height:62px}
+ .identity-copy strong{font-size:1.02rem}
+ .identity-copy small{font-size:.48rem;letter-spacing:.04em;line-height:1.35}
+ .hero,.page-hero{padding:48px 0}
+ .section{padding:46px 0}
+ .nav-inner{display:none;align-items:stretch;flex-direction:column;width:100%;gap:0;padding:5px 4% 14px}
+ .nav-inner.open{display:flex}
+ .nav-inner a{justify-content:flex-start;padding:11px 12px;border-top:1px solid #ffffff20;font-size:.82rem}
+}
+
 </style></head><body><div class="topline"></div><header><div class="header-inner"><a class="identity" href="index.html"><img src="assets/images/72AF1824-7EE2-475B-BFF0-A511C5779FD7.png" alt="BAPBI logo"><span class="identity-copy"><strong>Bethesda Apostolic</strong><strong>Pentecostal Bible Institute</strong><small>EQUIPPING BELIEVERS • BUILDING LEADERS • ADVANCING THE KINGDOM</small></span></a><button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false" onclick="const n=document.getElementById('mainnav');n.classList.toggle('open');this.setAttribute('aria-expanded',n.classList.contains('open'))">☰</button></div><nav class="navline" id="mainnav"><div class="nav-inner"><a href="index.html">Home</a><a href="about.html">About BAPBI</a><a href="curriculum.html">Academics</a><a href="courses.html">Courses</a><a href="leadership.html">Faculty</a><a class="active" href="student-portal.html">Student Portal</a><a href="schedule.html">Calendar</a><a href="enrollment.html">Admissions</a><a href="resources.html">Resources</a><a href="contact.html">Contact</a></div></nav></header><main><section class="hero"><div class="wrap"><span class="eyebrow">Student Portal</span><h1>Fall Semester <span>2026.</span></h1><p>Welcome to the official BAPBI Fall Semester 2026 student hub. Access weekly assignments, class recaps, recordings, study guides, and supporting course materials from one central location.</p></div></section><section class="section"><div class="wrap"><div class="section-heading"><span class="eyebrow">Course of Study</span><h2>Under Cover</h2><p>Discover Your Response to Leadership by John Bevere.</p></div><article class="course-panel"><h3>Spiritual Authority and Biblical Leadership</h3><p>The semester study explores biblical principles concerning spiritual authority, submission, obedience, spiritual maturity, and our response to God's established leadership through <em>Under Cover: Discover Your Response to Leadership</em> by John Bevere.</p></article></div></section><section class="section" style="background:#f7fbfd"><div class="wrap"><div class="section-heading"><span class="eyebrow">Student Resources</span><h2>Semester Resources</h2><p>Choose a resource below to review assignments, recordings, and study materials.</p></div><div class="resource-grid"><article class="resource-card"><span class="number">01</span><h3>Weekly Assignments</h3><p>Weekly reading expectations, class discussions, assignments, quizzes, due dates, and preparation materials.</p><a class="button" href="weekly-assign.html">Open Weekly Assignments →</a></article><article class="resource-card"><span class="number">02</span><h3>Weekly Class Recaps</h3><p>Review class recaps and access session recordings as available throughout the semester.</p><a class="button" href="fall-weekly-recordings.html">Open Class Recaps →</a></article><article class="resource-card"><span class="number">03</span><h3>Study Guides and Course Materials</h3><p>Find lesson outlines, study guides, preparation materials, and additional course resources.</p><a class="button" href="fall-study-guides.html">Open Study Guides →</a></article></div><div class="notice"><strong>Student Access</strong><p>Course materials and student resources are intended for enrolled BAPBI students and are provided for educational use within the Institute.</p></div><p style="margin-top:28px"><a class="button" href="student-portal.html">← Back to Student Portal</a></p></div></section></main><footer><div class="wrap footer-inner"><div><div class="footer-title">BAPBI</div><strong>Bethesda Apostolic Pentecostal Bible Institute</strong><small>Equipping believers. Building leaders. Advancing the Kingdom through Apostolic biblical education.</small></div><div><strong>Grounded in the Word</strong><p>Study with purpose. Grow with conviction. Serve with faith.</p></div><div><strong>Explore the Institute</strong><p><a href="student-portal.html">Student Portal</a> · <a href="fall-semester.html">Fall Semester</a> · <a href="contact.html">Contact</a></p></div><div class="footer-bottom"><small>© 2026 Bethesda Apostolic Pentecostal Bible Institute.</small><small>For the Kingdom. For His Glory.</small></div></div></footer></body></html>
