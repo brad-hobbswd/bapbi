@@ -41,6 +41,16 @@
    nav.innerHTML="";
    const inner=document.createElement("div");
    inner.className="bapbi-nav-inner";
+   const menu=document.createElement("button");
+   menu.type="button";menu.className="bapbi-menu-toggle";
+   menu.setAttribute("aria-label","Open navigation menu");menu.setAttribute("aria-expanded","false");
+   menu.innerHTML='<span></span><span></span><span></span>';
+   menu.addEventListener("click",()=>{
+    const open=inner.classList.toggle("menu-open");
+    menu.setAttribute("aria-expanded",String(open));
+    menu.setAttribute("aria-label",open?"Close navigation menu":"Open navigation menu");
+   });
+   inner.append(menu);
    links.forEach(([href,label])=>{
     const a=document.createElement("a");
     a.href=href;
@@ -51,7 +61,7 @@
    });
    const search=document.createElement("button");
    search.type="button";search.className="bapbi-search-trigger";search.setAttribute("aria-label","Search the BAPBI website");
-   search.innerHTML='<span aria-hidden="true">⌕</span><span>Search</span>';
+   search.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.7"></circle><path d="m16 16 5 5"></path></svg>';
    search.addEventListener("click",()=>window.dispatchEvent(new Event("bapbi:open-search")));
    inner.append(search);
    nav.append(inner);
