@@ -17,3 +17,16 @@
 @media(max-width:900px){.nav-inner{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:100%}.nav-inner>a{white-space:normal;min-height:46px}}
 @media(max-width:760px){.header-inner{width:92%;min-height:78px}.identity img{width:62px;height:62px;flex-basis:62px}.identity-copy strong{font-size:1.05rem}.identity-copy small{font-size:.48rem;letter-spacing:.04em}.menu-toggle{display:block}.navline:not(.open){display:none}.navline.open{display:block}.nav-inner{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:100%}.nav-inner>a{white-space:normal;padding:11px 6px;border-top:1px solid #ffffff20}}
 @media(max-width:420px){.identity{gap:8px}.identity img{width:54px;height:54px;flex-basis:54px}.identity-copy strong{font-size:.93rem}.identity-copy small{font-size:.42rem}}
+
+/* Sunday Facebook Live countdown: Spiritual Covering card only. */
+.sunday-live{margin-top:22px;padding:20px;border-radius:6px;background:linear-gradient(135deg,#062b59,#07558b);color:#fff;border-left:5px solid #a8e500}
+.sunday-live .live-eyebrow{display:block;color:#b9ed35;font-size:.72rem;font-weight:900;letter-spacing:.12em;text-transform:uppercase}
+.sunday-live h4{margin:7px 0 4px;color:#fff;font-size:1.2rem}
+.sunday-live .live-time{margin:0;color:#e3f1fa;font-size:.9rem}
+.live-countdown{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:17px 0 10px}
+.live-countdown div{padding:10px 4px;text-align:center;border:1px solid #ffffff35;border-radius:4px;background:#ffffff12}
+.live-countdown strong{display:block;color:#fff;font-size:1.55rem;font-variant-numeric:tabular-nums;line-height:1.2}
+.live-countdown span{display:block;margin-top:4px;color:#d8eafa;font-size:.68rem;font-weight:800;text-transform:uppercase}
+.sunday-live .live-status{margin:8px 0 14px;color:#e3f1fa;font-size:.82rem}
+.sunday-live .live-button{background:#a8e500;color:#062b59}
+@media(max-width:420px){.live-countdown{gap:5px}.live-countdown strong{font-size:1.25rem}.live-countdown div{padding:9px 2px}}
