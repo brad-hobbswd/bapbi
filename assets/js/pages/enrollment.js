@@ -1,0 +1,1 @@
+(function(){const form=document.getElementById('enrollment-form');if(form){form.addEventListener('submit',function(){window.setTimeout(function(){window.location.href='thank-you.html';},1500);});}}());
