@@ -12,6 +12,15 @@
   ["resources.html","Resources"],
   ["contact.html","Contact & Connect"]
  ];
+ const addFavicon=()=>{
+  const iconPath="assets/images/72AF1824-7EE2-475B-BFF0-A511C5779FD7.png";
+  [["icon","image/png"],["apple-touch-icon","image/png"]].forEach(([rel,type])=>{
+   let link=document.querySelector('link[rel="'+rel+'"]');
+   if(!link){link=document.createElement("link");link.rel=rel;document.head.append(link);}
+   link.type=type;
+   link.href=iconPath;
+  });
+ };
  const addStyles=()=>{
   if(document.querySelector('link[href="assets/css/navigation.css"]')) return;
   const link=document.createElement("link");
@@ -20,6 +29,7 @@
   document.head.append(link);
  };
  const renderSharedChrome=()=>{
+  addFavicon();
   addStyles();
   const current=(location.pathname.split("/").pop()||"index.html").toLowerCase();
   document.querySelectorAll("header nav, .site-header nav, body > nav, .masthead + nav").forEach(nav=>{
