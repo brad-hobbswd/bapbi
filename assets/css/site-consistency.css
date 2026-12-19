@@ -8,6 +8,8 @@ header .identity img,header .brand img{width:76px;height:76px;flex:0 0 76px;obje
 header .identity-copy{display:flex;flex-direction:column;line-height:1.12}
 header .identity-copy strong{color:var(--bapbi-navy);font:900 1.25rem/1.12 Georgia,serif}
 header .identity-copy small,header .brand small{display:block;color:var(--bapbi-blue);font-size:.58rem;font-weight:900;letter-spacing:.07em;line-height:1.45;margin-top:6px}
+ .masthead+nav .nav-inner{width:min(1450px,96%);margin:0 auto;display:flex;align-items:stretch;justify-content:center;flex-wrap:wrap;gap:0}
+.masthead+nav .nav-inner a{display:flex;align-items:center;justify-content:center;flex:1 1 auto;min-height:54px;padding:12px clamp(7px,1vw,15px);text-align:center;white-space:nowrap;line-height:1.25}
 header .nav-inner,header .navinner{width:min(1450px,96%);margin:0 auto;display:flex;align-items:stretch;justify-content:center;flex-wrap:wrap;gap:0}
 header .nav-inner a,header .navinner a{display:flex;align-items:center;justify-content:center;flex:1 1 auto;min-height:54px;padding:12px clamp(7px,1vw,15px);text-align:center;white-space:nowrap;line-height:1.25}
 header nav a{transition:background-color .18s ease,color .18s ease}
@@ -17,6 +19,8 @@ main .wrap,main .content-container,main .container{margin-left:auto;margin-right
 img{max-width:100%}
 footer a{transition:color .18s ease}
 @media(max-width:900px){
+ .masthead+nav .nav-inner{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:100%}
+ .masthead+nav .nav-inner a{white-space:normal;min-height:46px}
  header .nav-inner{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:100%}
  header .nav-inner a{white-space:normal;min-height:46px}
 }
