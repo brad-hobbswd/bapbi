@@ -31,7 +31,7 @@
  const renderSharedChrome=()=>{
   addStyles();
   const current=(location.pathname.split("/").pop()||"index.html").toLowerCase();
-  document.querySelectorAll("nav").forEach(nav=>{
+  document.querySelectorAll("header nav, .site-header nav, body > nav, .masthead + nav").forEach(nav=>{
    if(nav.closest("footer")) return;
    nav.classList.add("bapbi-main-nav");
    nav.setAttribute("aria-label","Main navigation");
