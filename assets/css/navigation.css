@@ -1,0 +1,8 @@
+/* Shared BAPBI primary navigation. Keep page-specific rules out of this file. */
+.bapbi-main-nav{position:relative!important;z-index:100!important;width:100%;background:linear-gradient(180deg,#0a376d,#041e40)!important;box-shadow:0 5px 14px #061e3d35!important}
+.bapbi-main-nav .bapbi-nav-inner{width:min(1450px,100%);min-height:56px;margin:0 auto;display:flex;align-items:stretch;justify-content:center;gap:0}
+.bapbi-main-nav .bapbi-nav-inner>a{box-sizing:border-box;display:flex;flex:1 1 auto;align-items:center;justify-content:center;min-height:56px;padding:12px clamp(7px,1vw,15px);color:#fff!important;text-decoration:none!important;text-align:center;white-space:nowrap;font:800 clamp(.68rem,.82vw,.86rem)/1.2 Arial,Helvetica,sans-serif!important;text-transform:uppercase;transition:background-color .18s ease,color .18s ease}
+.bapbi-main-nav .bapbi-nav-inner>a:hover,.bapbi-main-nav .bapbi-nav-inner>a.active{background:#a8e500!important;color:#062b59!important}
+.bapbi-main-nav .bapbi-nav-inner>a:focus-visible{outline:3px solid #00a9dc;outline-offset:-3px}
+@media(max-width:900px){.bapbi-main-nav .bapbi-nav-inner{display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}.bapbi-main-nav .bapbi-nav-inner>a{white-space:normal;min-height:48px;padding:10px 5px;font-size:.72rem!important}}
+@media(max-width:600px){.bapbi-main-nav .bapbi-nav-inner{grid-template-columns:repeat(2,minmax(0,1fr))}.bapbi-main-nav .bapbi-nav-inner>a{min-height:46px;font-size:.72rem!important}}
