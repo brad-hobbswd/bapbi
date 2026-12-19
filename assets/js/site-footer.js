@@ -8,6 +8,7 @@
   ["leadership.html","Faculty"],
   ["student-portal.html","Student Portal"],
   ["schedule.html","Calendar"],
+  ["news.html","News"],
   ["enrollment.html","Admissions"],
   ["resources.html","Resources"],
   ["contact.html","Contact & Connect"]
@@ -63,7 +64,7 @@
      <a href="curriculum.html">Academics</a><a href="courses.html">Courses</a>
      <a href="leadership.html">Faculty</a><a href="enrollment.html">Admissions</a>
      <a href="student-portal.html">Student Portal</a><a href="schedule.html">Calendar</a>
-     <a href="resources.html">Resources</a><a href="contact.html">Contact & Connect</a>
+     <a href="news.html">News & Updates</a><a href="resources.html">Resources</a><a href="contact.html">Contact & Connect</a>
     </div></div>
     <div><strong class="bapbi-footer-heading">Connect & Information</strong>
      <p><a href="https://mercyforyou.org/" target="_blank" rel="noopener noreferrer">Bethesda Tabernacle</a></p>
