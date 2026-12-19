@@ -1,0 +1,29 @@
+name: Refresh BAPBI search and news
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - "assets/data/news.json"
+      - "assets/data/search-index.json"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  refresh-site-data:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out site
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Build search index and news feed
+        run: node scripts/build-site-data.mjs
+      - name: Publish generated site data
+        run: |
+          if [[ -n "$(git status --porcelain assets/data)" ]]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add assets/data/news.json assets/data/search-index.json
+            git commit -m "Refresh automatic BAPBI news and search index"
+            git push
+          fi
