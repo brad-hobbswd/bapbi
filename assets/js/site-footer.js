@@ -8,10 +8,10 @@
   ["leadership.html","Faculty"],
   ["student-portal.html","Student Portal"],
   ["schedule.html","Calendar"],
-  ["news.html","News"],
   ["enrollment.html","Admissions"],
   ["resources.html","Resources"],
-  ["contact.html","Contact & Connect"]
+  ["contact.html","Contact & Connect"],
+  ["news.html","News"]
  ];
  const addFavicon=()=>{
   const iconPath="assets/images/72AF1824-7EE2-475B-BFF0-A511C5779FD7.png";
@@ -51,14 +51,17 @@
     menu.setAttribute("aria-label",open?"Close navigation menu":"Open navigation menu");
    });
    inner.append(menu);
+   const linkList=document.createElement("div");
+   linkList.className="bapbi-nav-links";
    links.forEach(([href,label])=>{
     const a=document.createElement("a");
     a.href=href;
     a.textContent=label;
     const selected=current===href || (current==="beliefs.html" && href==="about.html");
     if(selected){a.classList.add("active");a.setAttribute("aria-current","page");}
-    inner.append(a);
+    linkList.append(a);
    });
+   inner.append(linkList);
    const search=document.createElement("button");
    search.type="button";search.className="bapbi-search-trigger";search.setAttribute("aria-label","Search the BAPBI website");
    search.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.7"></circle><path d="m16 16 5 5"></path></svg>';
