@@ -1,0 +1,38 @@
+:root{--news-navy:#062b59;--news-blue:#0755a0;--news-cyan:#00a9dc;--news-lime:#a8e500;--news-ink:#183653;--news-muted:#58718a}
+.news-wrap{width:min(1120px,92%);margin-inline:auto}
+.news-hero{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(115deg,#062b59 0%,#0755a0 54%,#008bbd 100%);color:#fff;padding:clamp(68px,9vw,112px) 0 82px}
+.news-hero:before,.news-hero:after{content:"";position:absolute;z-index:-1;border:1px solid #ffffff24;border-radius:50%;pointer-events:none}
+.news-hero:before{width:520px;height:520px;right:-120px;top:-270px;box-shadow:0 0 0 34px #ffffff08,0 0 0 78px #ffffff08,0 0 0 126px #ffffff06}
+.news-hero:after{width:320px;height:320px;right:16%;bottom:-260px;box-shadow:0 0 0 28px #ffffff0c,0 0 0 62px #ffffff09}
+.news-hero-water{position:absolute;z-index:-1;inset:auto 0 0;height:18px;background:linear-gradient(90deg,#a8e500,#00c2d8,#a8e500);opacity:.9}
+.news-hero-content{position:relative}
+.news-eyebrow{display:inline-block;color:#a8e500;font-size:.76rem;font-weight:900;letter-spacing:.16em;text-transform:uppercase}
+.news-hero h1{max-width:850px;margin:18px 0 20px;color:#fff;font:900 clamp(2.35rem,6vw,4.8rem)/1.04 Georgia,serif;letter-spacing:-.035em}
+.news-hero h1 span{color:#bdeeff}
+.news-hero p{max-width:690px;margin:0 0 30px;color:#e1f3ff;font-size:1.08rem;line-height:1.8}
+.news-button{display:inline-flex;align-items:center;gap:14px;padding:14px 21px;border-radius:5px;background:#a8e500;color:#082d55;text-decoration:none;font-weight:900;box-shadow:0 8px 22px #001d3b30;transition:transform .18s ease,background .18s ease}
+.news-button:hover{transform:translateY(-2px);background:#c2f52d}
+.news-intro{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:end;padding:70px 0 35px}
+.news-intro h2,.news-subscribe h2{margin:10px 0 0;color:var(--news-navy);font:900 clamp(1.9rem,4vw,2.8rem)/1.12 Georgia,serif}
+.news-intro h2 span{color:var(--news-blue)}
+.news-intro>p{margin:0;color:var(--news-muted);font-size:1rem;line-height:1.8}
+.news-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:20px;padding:12px 0 76px}
+.news-card{position:relative;display:flex;flex-direction:column;align-items:flex-start;min-height:270px;padding:28px;border:1px solid #dce8f1;border-top:4px solid var(--news-cyan);border-radius:9px;background:linear-gradient(160deg,#fff,#f5fbff);box-shadow:0 12px 30px #0a396010}
+.news-card-featured{border-top-color:var(--news-lime);background:linear-gradient(145deg,#f6fce9,#fff 70%)}
+.news-card-icon{display:grid;place-items:center;width:42px;height:42px;margin-bottom:20px;border-radius:50%;background:#e4f5fb;color:var(--news-blue);font-size:1.35rem}
+.news-card-featured .news-card-icon{background:#edf8d7;color:#4c7900}
+.news-card-label{color:var(--news-blue);font-size:.7rem;font-weight:900;letter-spacing:.12em;text-transform:uppercase}
+.news-card h3{margin:10px 0;color:var(--news-navy);font:800 1.35rem/1.2 Georgia,serif}
+.news-card p{margin:0 0 22px;color:var(--news-muted);line-height:1.7}
+.news-card a{margin-top:auto;color:var(--news-blue);font-weight:900;text-decoration:none}
+.news-card a:hover{text-decoration:underline}
+.news-card-status{margin-top:auto;padding:8px 11px;border-radius:4px;background:#eaf5d5;color:#456c08;font-size:.78rem;font-weight:800}
+.news-subscribe{background:linear-gradient(110deg,#eaf7fc,#f4fbe7);border-top:1px solid #d9eaf0;border-bottom:1px solid #d9eaf0}
+.news-subscribe-inner{display:flex;align-items:center;justify-content:space-between;gap:30px;padding:48px 0}
+.news-subscribe h2{font-size:clamp(1.7rem,3.5vw,2.35rem)}
+.news-subscribe p{max-width:660px;margin:12px 0 0;color:var(--news-muted);line-height:1.7}
+.news-button-light{flex:0 0 auto;background:var(--news-navy);color:#fff}
+.news-button-light:hover{background:var(--news-blue)}
+@media(max-width:800px){.news-intro{grid-template-columns:1fr;gap:18px;padding-top:54px}.news-grid{grid-template-columns:1fr 1fr}.news-card-featured{grid-column:1/-1}}
+@media(max-width:560px){.news-hero{padding:62px 0 68px}.news-hero p{font-size:1rem}.news-grid{grid-template-columns:1fr;padding-bottom:54px}.news-card-featured{grid-column:auto}.news-subscribe-inner{align-items:flex-start;flex-direction:column;padding:38px 0}}
+@media(prefers-reduced-motion:reduce){.news-button{transition:none}}
