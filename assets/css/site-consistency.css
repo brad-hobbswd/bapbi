@@ -1,0 +1,37 @@
+/* BAPBI site-wide alignment and navigation consistency */
+:root{--bapbi-navy:#062b59;--bapbi-blue:#0755a0;--bapbi-cyan:#00a9dc;--bapbi-lime:#a8e500}
+html{scroll-behavior:smooth}
+body{overflow-x:hidden}
+header .header-inner,header .head{width:min(1380px,94%);margin-inline:auto;min-height:92px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+header .identity,header .brand{display:flex;align-items:center;gap:13px;min-width:0}
+header .identity img,header .brand img{width:76px;height:76px;flex:0 0 76px;object-fit:contain}
+header .identity-copy{display:flex;flex-direction:column;line-height:1.12}
+header .identity-copy strong{color:var(--bapbi-navy);font:900 1.25rem/1.12 Georgia,serif}
+header .identity-copy small,header .brand small{display:block;color:var(--bapbi-blue);font-size:.58rem;font-weight:900;letter-spacing:.07em;line-height:1.45;margin-top:6px}
+header .nav-inner,header .navinner{width:min(1450px,96%);margin:0 auto;display:flex;align-items:stretch;justify-content:center;flex-wrap:wrap;gap:0}
+header .nav-inner a,header .navinner a{display:flex;align-items:center;justify-content:center;flex:1 1 auto;min-height:54px;padding:12px clamp(7px,1vw,15px);text-align:center;white-space:nowrap;line-height:1.25}
+header nav a{transition:background-color .18s ease,color .18s ease}
+header nav a:focus-visible,header button:focus-visible{outline:3px solid var(--bapbi-cyan);outline-offset:2px}
+main{min-width:0}
+main .wrap,main .content-container,main .container{margin-left:auto;margin-right:auto}
+img{max-width:100%}
+footer a{transition:color .18s ease}
+@media(max-width:900px){
+ header .nav-inner{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:100%}
+ header .nav-inner a{white-space:normal;min-height:46px}
+}
+@media(max-width:760px){
+ header .header-inner,header .head{min-height:78px;width:92%}
+ header .identity img,header .brand img{width:62px;height:62px;flex-basis:62px}
+ header .identity-copy strong{font-size:1.05rem}
+ header .identity-copy small,header .brand small{font-size:.48rem;letter-spacing:.04em}
+ header .navinner.open{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+ header .navinner:not(.open){display:none}
+ header .navinner a{white-space:normal;text-align:center;padding:11px 6px}
+}
+@media(max-width:420px){
+ header .identity,header .brand{gap:8px}
+ header .identity img,header .brand img{width:54px;height:54px;flex-basis:54px}
+ header .identity-copy strong{font-size:.93rem}
+ header .identity-copy small,header .brand small{font-size:.42rem}
+}
