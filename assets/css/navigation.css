@@ -63,3 +63,9 @@ header .bapbi-home-banner-link:hover{color:inherit!important;text-decoration:non
 .site-header .identity:hover strong,
 .site-header .identity:hover small{text-decoration:none!important;border-bottom:0!important}
 @media(min-width:901px){.site-header .menu-toggle{display:none!important}}
+
+
+/* Final full-width footer attribution: quiet, centered, clickable, never underlined. */
+.bapbi-design-credit{display:block!important;box-sizing:border-box!important;width:100%!important;max-width:none!important;flex:0 0 100%!important;align-self:stretch!important;margin:14px 0 0!important;padding:12px 18px 16px!important;border:0!important;text-align:center!important;color:#8ca5bc!important;font:400 .76rem/1.5 Arial,Helvetica,sans-serif!important}
+.bapbi-design-credit a,.bapbi-design-credit a:link,.bapbi-design-credit a:visited,.bapbi-design-credit a:hover,.bapbi-design-credit a:focus,.bapbi-design-credit a:active{color:#fff!important;text-decoration:none!important;border:0!important;border-bottom:0!important;box-shadow:none!important;outline-offset:3px}
+.bapbi-design-credit a:hover{color:#a8e500!important}
