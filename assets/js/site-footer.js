@@ -31,6 +31,18 @@
   addFavicon();
   addStyles();
   if(!document.querySelector('script[data-bapbi-search]')){const s=document.createElement("script");s.src="assets/js/search.js";s.defer=true;s.dataset.bapbiSearch="true";document.body.append(s);}
+  // Make the BAPBI top banner a clean home link on every page.
+  document.querySelectorAll(".masthead .banner-inner, header .banner-inner").forEach(container=>{
+   const bannerImage=container.querySelector("img");
+   if(!bannerImage) return;
+   if(bannerImage.closest("a")) return;
+   const homeLink=document.createElement("a");
+   homeLink.href="index.html";
+   homeLink.className="bapbi-home-banner-link";
+   homeLink.setAttribute("aria-label","Bethesda Apostolic Pentecostal Bible Institute home");
+   container.insertBefore(homeLink,bannerImage);
+   homeLink.append(bannerImage);
+  });
   const current=(location.pathname.split("/").pop()||"index.html").toLowerCase();
   document.querySelectorAll("header nav, .site-header nav, body > nav, .masthead + nav").forEach(nav=>{
    if(nav.closest("footer")) return;
