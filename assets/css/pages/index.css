@@ -33,12 +33,12 @@ footer{background:#06264d;color:#e8f4fc;padding:28px 20px;text-align:center;bord
 
 
 /* Homepage banner: increase vertical presence while keeping artwork centered */
-.masthead .banner-inner{height:340px;overflow:hidden}
-.masthead .banner-inner img{width:100%;height:100%;object-fit:cover;object-position:center}
+.masthead .banner-inner{height:340px;overflow:hidden;background:#fff;display:flex;align-items:center;justify-content:center}
+.masthead .banner-inner img{display:block;width:100%;height:100%;object-fit:contain;object-position:center}
 @media(max-width:900px){
  .masthead .banner-inner{height:270px}
 }
 @media(max-width:600px){
  .masthead .banner-inner{height:210px}
- .masthead .banner-inner img{height:100%;object-fit:cover;object-position:center}
+ .masthead .banner-inner img{height:100%;object-fit:contain;object-position:center}
 }
