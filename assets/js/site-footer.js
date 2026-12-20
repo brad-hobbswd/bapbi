@@ -23,11 +23,9 @@
   });
  };
  const addStyles=()=>{
-  if(document.querySelector('link[href="assets/css/navigation.css"]')) return;
-  const link=document.createElement("link");
-  link.rel="stylesheet";
-  link.href="assets/css/navigation.css";
-  document.head.append(link);
+  let link=[...document.querySelectorAll('link[rel="stylesheet"]')].find(item=>item.href.includes("assets/css/navigation.css"));
+  if(!link){link=document.createElement("link");link.rel="stylesheet";document.head.append(link);}
+  link.href="assets/css/navigation.css?v=20261219-desktop-nav-2";
  };
  const renderSharedChrome=()=>{
   addFavicon();
