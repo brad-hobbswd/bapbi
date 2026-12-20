@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-20T14:13:14.579Z",
+  "updatedAt": "2026-12-20T14:14:57.193Z",
   "items": [
+    {
+      "id": "e2ced52",
+      "referenceNumber": 45,
+      "date": "2026-12-20T09:14:41-05:00",
+      "title": "Unify BAPBI typography sizing alignment and visual theme",
+      "summary": "A website design or functionality update was published.",
+      "links": []
+    },
     {
       "id": "f17615a",
       "referenceNumber": 44,
