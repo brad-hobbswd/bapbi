@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-20T14:33:46.836Z",
+  "updatedAt": "2026-12-20T14:39:50.659Z",
   "items": [
+    {
+      "id": "d2be833",
+      "referenceNumber": 50,
+      "date": "2026-12-20T09:39:39-05:00",
+      "title": "Fine-comb site review: correct page structure and styling",
+      "summary": "Published updates to Fall Study Guides.",
+      "links": [
+        {
+          "url": "fall-study-guides.html",
+          "label": "Fall Study Guides"
+        }
+      ]
+    },
     {
       "id": "03c35ac",
       "referenceNumber": 49,
