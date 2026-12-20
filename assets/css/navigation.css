@@ -31,3 +31,14 @@
  .bapbi-main-nav .bapbi-nav-links>a[href="news.html"]:after{top:7px;right:9px}
  .bapbi-main-nav .bapbi-nav-inner>.bapbi-search-trigger{position:static;transform:none;order:2;flex:0 0 42px;margin:2px 0}
 }
+
+
+/* Persistent page feedback and support access */
+.bapbi-page-support{position:fixed;right:16px;bottom:16px;z-index:999;display:flex;align-items:center;gap:9px;min-height:48px;padding:7px 15px 7px 8px;border:2px solid #a8e500;border-radius:999px;background:linear-gradient(135deg,#0a376d,#041e40);color:#fff!important;text-decoration:none!important;box-shadow:0 5px 18px #00152d55;transition:transform .18s ease,box-shadow .18s ease}
+.bapbi-page-support:hover{transform:translateY(-2px);box-shadow:0 8px 22px #00152d70}
+.bapbi-page-support:focus-visible{outline:3px solid #00a9dc;outline-offset:3px}
+.bapbi-support-icon{display:flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:#a8e500;color:#062b59;font:bold 1.1rem/1 Arial,sans-serif}
+.bapbi-support-copy{display:flex;flex-direction:column;gap:2px;line-height:1.1}
+.bapbi-support-copy strong{font-size:.8rem;font-weight:900;text-transform:uppercase;letter-spacing:.04em}
+.bapbi-support-copy small{font-size:.65rem;color:#d9efff}
+@media(max-width:600px){.bapbi-page-support{right:10px;bottom:10px;min-height:44px;padding:6px 12px 6px 7px}.bapbi-support-icon{width:28px;height:28px}}
