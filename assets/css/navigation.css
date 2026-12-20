@@ -69,3 +69,52 @@ header .bapbi-home-banner-link:hover{color:inherit!important;text-decoration:non
 .bapbi-design-credit{display:block!important;box-sizing:border-box!important;width:100%!important;max-width:none!important;flex:0 0 100%!important;align-self:stretch!important;margin:14px 0 0!important;padding:12px 18px 16px!important;border:0!important;text-align:center!important;color:#8ca5bc!important;font:400 .76rem/1.5 Arial,Helvetica,sans-serif!important}
 .bapbi-design-credit a,.bapbi-design-credit a:link,.bapbi-design-credit a:visited,.bapbi-design-credit a:hover,.bapbi-design-credit a:focus,.bapbi-design-credit a:active{color:#fff!important;text-decoration:none!important;border:0!important;border-bottom:0!important;box-shadow:none!important;outline-offset:3px}
 .bapbi-design-credit a:hover{color:#a8e500!important}
+
+
+/* BAPBI cross-page alignment system: shared header, content rails and footer. */
+:root{--bapbi-site-width:1120px;--bapbi-wide-width:1220px}
+html{width:100%;overflow-x:hidden}
+body{width:100%;min-width:320px;margin:0;overflow-x:hidden}
+/* Consistent institute identity alignment on interior pages. */
+.site-header,.site-header .header-inner{width:100%;}
+.site-header .header-inner{max-width:1380px;min-height:94px;margin:0 auto;padding:10px 3%;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.site-header .identity{display:flex;align-items:center;gap:14px;min-width:0;text-decoration:none!important}
+.site-header .identity img{display:block;width:78px;height:78px;flex:0 0 78px;object-fit:contain}
+.site-header .identity-copy{display:flex;flex-direction:column;line-height:1.12}
+.site-header .identity-copy strong{margin:0;color:#062b59;font:900 1.3rem/1.12 Georgia,'Times New Roman',serif}
+.site-header .identity-copy small{margin-top:6px;color:#0755a0;font-size:.58rem;font-weight:900;letter-spacing:.07em;line-height:1.4}
+/* One shared content rail keeps headings, paragraphs and cards aligned page to page. */
+main>.wrap,main>.news-wrap,main>.content-container,main>.container,main>.page-container,main>.content-wrap,
+main section>.wrap,main section>.news-wrap,main section>.content-container,main section>.container,main section>.page-container,main section>.content-wrap{width:min(var(--bapbi-site-width),92%)!important;max-width:var(--bapbi-site-width)!important;margin-left:auto!important;margin-right:auto!important}
+main .feature-inner,main .shortcut-grid{max-width:var(--bapbi-wide-width)!important;margin-left:auto!important;margin-right:auto!important}
+main section:not(.full-bleed){box-sizing:border-box}
+main img,main video,main iframe{max-width:100%;height:auto}
+/* Shared navigation: desktop always shows the full horizontal navigation. */
+@media(min-width:901px){
+ .site-header .menu-toggle,.site-header .bapbi-menu-toggle,.bapbi-main-nav .bapbi-menu-toggle{display:none!important}
+ .site-header .nav-inner{display:flex!important;flex-direction:row!important;flex-wrap:nowrap!important;align-items:stretch;justify-content:space-between;width:min(1450px,96%);margin:0 auto}
+ .site-header .nav-inner>a{display:flex;align-items:center;justify-content:center;flex:1 1 auto;min-width:0;min-height:56px;padding:12px 8px;white-space:nowrap;font-size:clamp(.62rem,.78vw,.86rem)}
+}
+@media(max-width:900px){
+ .site-header .header-inner{width:94%;min-height:82px;padding:8px 0}
+ .site-header .identity img{width:66px;height:66px;flex-basis:66px}
+ .site-header .identity-copy strong{font-size:clamp(.92rem,3vw,1.12rem)}
+ .site-header .identity-copy small{font-size:clamp(.42rem,1.5vw,.54rem);letter-spacing:.035em}
+ .site-header .menu-toggle{display:block;flex:0 0 auto}
+ .site-header .nav-inner{display:none;flex-direction:column;width:100%;padding:5px 4% 14px}
+ .site-header .nav-inner.open{display:flex}
+ .site-header .nav-inner>a{justify-content:flex-start;min-height:44px;padding:11px 12px;white-space:normal;border-top:1px solid #ffffff20}
+}
+@media(max-width:560px){
+ .site-header .header-inner{min-height:74px}
+ .site-header .identity{gap:8px}
+ .site-header .identity img{width:56px;height:56px;flex-basis:56px}
+ .site-header .identity-copy strong{font-size:clamp(.82rem,4vw,1rem)}
+ .site-header .identity-copy small{font-size:.39rem;line-height:1.3}
+}
+/* Normalize section spacing while preserving full-bleed hero and feature backgrounds. */
+.page-hero,.news-hero{width:100%}
+.page-hero>.wrap,.news-hero>.news-wrap{max-width:var(--bapbi-site-width)!important}
+/* Footer credit uses the same full-width alignment rail on every page. */
+.bapbi-design-credit{width:100%!important;max-width:100%!important;margin:12px 0 0!important;padding:12px 4% 16px!important;border:0!important;text-align:center!important}
+.bapbi-design-credit a,.bapbi-design-credit a:link,.bapbi-design-credit a:visited,.bapbi-design-credit a:hover,.bapbi-design-credit a:focus,.bapbi-design-credit a:active{text-decoration:none!important;border:0!important;border-bottom:0!important;box-shadow:none!important}
