@@ -55,7 +55,7 @@
   const graph=[{
    "@context":"https://schema.org","@type":"EducationalOrganization","name":"Bethesda Apostolic Pentecostal Bible Institute","alternateName":"BAPBI","url":siteRoot,"description":"A church-based Apostolic Pentecostal Bible institute committed to biblical education, Apostolic teaching, discipleship, and preparation for Christian service.","parentOrganization":{"@type":"Church","name":"Bethesda Tabernacle","url":"https://www.mercyforyou.org/"},"areaServed":{"@type":"City","name":"Lexington","address":{"@type":"PostalAddress","addressLocality":"Lexington","addressRegion":"KY","addressCountry":"US"}},"knowsAbout":["Oneness of God","Jesus Christ","Apostolic Pentecostal doctrine","Biblical studies","Repentance","Baptism in the name of Jesus Christ","The Holy Ghost","Christian discipleship","Prayer","Christian living"]
   },{
-   "@context":"https://schema.org","@type":"WebSite","name":"Bethesda Apostolic Pentecostal Bible Institute","url":siteRoot,"potentialAction":{"@type":"SearchAction","target":siteRoot+"?q={search_term_string}","query-input":"required name=search_term_string"}
+   "@context":"https://schema.org","@type":"WebSite","name":"Bethesda Apostolic Pentecostal Bible Institute","url":siteRoot
   },{
    "@context":"https://schema.org","@type":"WebPage","name":document.title,"description":description,"url":siteRoot+pagePath,"isPartOf":{"@type":"WebSite","url":siteRoot}
   }];
