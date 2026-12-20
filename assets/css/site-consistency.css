@@ -95,3 +95,45 @@ main .grid>*,main .cards>*,main .card-grid>*,main .feature-grid>*{min-width:0}
  nav .bapbi-about-menu:hover .bapbi-about-submenu,nav .bapbi-about-menu:focus-within .bapbi-about-submenu{display:block}
  nav .bapbi-about-submenu a{justify-content:center!important;white-space:normal}
 }
+
+
+/* BAPBI final visual system: consistent typography, scale, spacing and surfaces */
+:root{
+  --bapbi-navy:#062b59;
+  --bapbi-blue:#0755a0;
+  --bapbi-cyan:#00a9dc;
+  --bapbi-lime:#a8e500;
+  --bapbi-ink:#203247;
+  --bapbi-muted:#607487;
+  --bapbi-paper:#ffffff;
+  --bapbi-soft:#f1f8fc;
+  --bapbi-line:#d8e7ef;
+  --bapbi-content:1120px;
+  --bapbi-wide:1220px;
+}
+body{font-family:Arial,Helvetica,sans-serif;color:var(--bapbi-ink);font-size:16px;line-height:1.7}
+h1,h2,h3,h4,.page-hero h1,.news-hero h1{font-family:Georgia,"Times New Roman",serif;line-height:1.18;color:var(--bapbi-navy)}
+main h1{font-size:clamp(2.25rem,4.6vw,3.65rem);font-weight:800;letter-spacing:-.02em}
+main h2{font-size:clamp(1.8rem,3.2vw,2.55rem);font-weight:700}
+main h3{font-size:clamp(1.12rem,1.8vw,1.4rem);font-weight:700}
+main p,main li{font-size:1rem;line-height:1.75;color:var(--bapbi-muted)}
+main .eyebrow,main .news-eyebrow{font-family:Arial,Helvetica,sans-serif;font-size:.74rem;font-weight:900;letter-spacing:.14em;text-transform:uppercase}
+main section:not(.full-bleed){scroll-margin-top:24px}
+main .wrap,main .content-container,main .container,main .page-container,main .content-wrap,main .news-wrap{width:min(var(--bapbi-content),92%);max-width:var(--bapbi-content);margin-left:auto!important;margin-right:auto!important}
+main .feature-inner,main .shortcut-grid{max-width:var(--bapbi-wide);margin-left:auto;margin-right:auto}
+main .section{padding-block:clamp(42px,5.5vw,68px)}
+main .page-hero{padding-block:clamp(48px,6vw,70px)}
+main .page-hero p,main .news-hero p{font-size:1.04rem;line-height:1.75}
+main :is(.card,.serve-card,.foundation-card,.feature,.news-card,.bapbi-news-entry,.purpose-panel){
+  border-color:var(--bapbi-line);
+  border-radius:7px;
+}
+main :is(.card,.serve-card,.foundation-card,.feature,.news-card,.bapbi-news-entry){box-shadow:0 7px 22px #0a396010}
+main a{transition:color .18s ease,background-color .18s ease}
+main a:focus-visible,main button:focus-visible{outline:3px solid var(--bapbi-cyan);outline-offset:3px}
+@media(max-width:760px){
+  body{font-size:15px}
+  main h1{font-size:clamp(2rem,8vw,2.8rem)}
+  main h2{font-size:clamp(1.65rem,6vw,2.1rem)}
+  main p,main li{font-size:.96rem;line-height:1.7}
+}
