@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-20T14:53:58.058Z",
+  "updatedAt": "2026-12-20T14:55:08.038Z",
   "items": [
+    {
+      "id": "80b3e1d",
+      "referenceNumber": 53,
+      "date": "2026-12-20T09:54:57-05:00",
+      "title": "Keep LGBTQIA+ discovery terms in metadata only",
+      "summary": "Published updates to Contact.",
+      "links": [
+        {
+          "url": "contact.html",
+          "label": "Contact"
+        }
+      ]
+    },
     {
       "id": "38fc94d",
       "referenceNumber": 52,
