@@ -6,42 +6,48 @@
       "date": "2026-12-19T20:16:00-05:00",
       "title": "Use explicit CRLF line breaks in feedback email on mobile and desktop",
       "summary": "A website design or functionality update was published.",
-      "links": []
+      "links": [],
+      "referenceNumber": 19
     },
     {
       "id": "e0b18e7",
       "date": "2026-12-19T20:14:40-05:00",
       "title": "Fix line breaks in page feedback email template",
       "summary": "A website design or functionality update was published.",
-      "links": []
+      "links": [],
+      "referenceNumber": 18
     },
     {
       "id": "55c0814",
       "date": "2026-12-19T20:11:44-05:00",
       "title": "Style reference numbers on BAPBI news cards",
       "summary": "A website design or functionality update was published.",
-      "links": []
+      "links": [],
+      "referenceNumber": 17
     },
     {
       "id": "adec6e6",
       "date": "2026-12-19T20:10:24-05:00",
       "title": "Expand page feedback email template with guided details",
       "summary": "A website design or functionality update was published.",
-      "links": []
+      "links": [],
+      "referenceNumber": 16
     },
     {
       "id": "8530c6f",
       "date": "2026-12-19T20:07:46-05:00",
       "title": "Display news updates as responsive cards",
       "summary": "A website design or functionality update was published.",
-      "links": []
+      "links": [],
+      "referenceNumber": 15
     },
     {
       "id": "4c3fd51",
       "date": "2026-12-19T20:04:32-05:00",
       "title": "Style persistent page feedback and support link",
       "summary": "A website design or functionality update was published.",
-      "links": []
+      "links": [],
+      "referenceNumber": 14
     },
     {
       "id": "d9c5e80",
@@ -53,7 +59,8 @@
           "url": "contact.html",
           "label": "Contact"
         }
-      ]
+      ],
+      "referenceNumber": 13
     },
     {
       "id": "5b41d1f",
@@ -65,7 +72,8 @@
           "url": "contact.html",
           "label": "Contact"
         }
-      ]
+      ],
+      "referenceNumber": 12
     },
     {
       "id": "02b49a5",
@@ -77,49 +85,56 @@
           "url": "membership-foundations.html",
           "label": "Membership Foundations"
         }
-      ]
+      ],
+      "referenceNumber": 11
     },
     {
       "id": "2d5c53a",
       "date": "2026-12-19T19:53:44-05:00",
       "title": "Make BAPBI banner full width on mobile above navigation",
       "summary": "A website design or functionality update was published.",
-      "links": []
+      "links": [],
+      "referenceNumber": 10
     },
     {
       "id": "c038219",
       "date": "2026-12-19T19:50:27-05:00",
       "title": "Set desktop navigation to one wide landscape row",
       "summary": "A website design or functionality update was published.",
-      "links": []
+      "links": [],
+      "referenceNumber": 9
     },
     {
       "id": "8a16155",
       "date": "2026-12-19T19:46:00-05:00",
       "title": "Refresh navigation stylesheet to publish desktop layout",
       "summary": "A website design or functionality update was published.",
-      "links": []
+      "links": [],
+      "referenceNumber": 8
     },
     {
       "id": "ff806c3",
       "date": "2026-12-19T19:45:01-05:00",
       "title": "Improve desktop navigation spacing and readability",
       "summary": "A website design or functionality update was published.",
-      "links": []
+      "links": [],
+      "referenceNumber": 7
     },
     {
       "id": "5871993",
       "date": "2026-12-19T19:43:02-05:00",
       "title": "Extend BAPBI full-width navigation across desktop",
       "summary": "A website design or functionality update was published.",
-      "links": []
+      "links": [],
+      "referenceNumber": 6
     },
     {
       "id": "aba32b2",
       "date": "2026-12-19T19:41:17-05:00",
       "title": "Make BAPBI banner full width and refine desktop homepage layout",
       "summary": "A website design or functionality update was published.",
-      "links": []
+      "links": [],
+      "referenceNumber": 5
     },
     {
       "id": "d00caa8",
@@ -131,28 +146,32 @@
           "url": "leadership.html",
           "label": "Leadership"
         }
-      ]
+      ],
+      "referenceNumber": 4
     },
     {
       "id": "fcd0c24",
       "date": "2026-12-19T16:09:30-05:00",
       "title": "Compact mobile navigation dropdown and theme search icon",
       "summary": "A website design or functionality update was published.",
-      "links": []
+      "links": [],
+      "referenceNumber": 3
     },
     {
       "id": "e8137bb",
       "date": "2026-12-19T16:03:11-05:00",
       "title": "Show icon-only search and collapsible mobile navigation",
       "summary": "A website design or functionality update was published.",
-      "links": []
+      "links": [],
+      "referenceNumber": 2
     },
     {
       "id": "eea2db1",
       "date": "2026-12-19T15:57:37-05:00",
       "title": "Style automatic News activity feed",
       "summary": "A website design or functionality update was published.",
-      "links": []
+      "links": [],
+      "referenceNumber": 1
     }
   ]
 }
