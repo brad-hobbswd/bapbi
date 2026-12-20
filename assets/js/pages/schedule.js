@@ -9,7 +9,7 @@
  document.getElementById('calendar-month-title').textContent=monthName+' at Bethesda';
  document.getElementById('calendar-month-badge').textContent=monthName;
  const specialEvents={
-  '2026-12-20':[['','Church Christmas Dinner · Following Sunday morning worship','special']],
+  '2026-12-20':[['Following Sunday morning worship','Church Christmas Dinner','christmas']],
   '2026-12-24':[['','Christmas Eve','special']],
   '2026-12-25':[['','Christmas Day','special']],
   '2026-12-31':[['8:30 PM – 12:01 AM','New Year’s Eve · Watch Night Service','special']]
@@ -33,7 +33,7 @@
   [...dayEvents,...(specialEvents[dateKey]||[])].forEach(item=>{
    const event=document.createElement('div');event.className='calendar-event '+item[2];
    const title=document.createElement('strong');title.textContent=item[1];event.appendChild(title);
-   const time=document.createElement('small');time.textContent=item[0]||'Special guest';event.appendChild(time);
+   if(item[0]){const time=document.createElement('small');time.textContent=item[0];event.appendChild(time);}
    cell.appendChild(event);
   });
   host.appendChild(cell);
