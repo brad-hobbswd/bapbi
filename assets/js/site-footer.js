@@ -33,7 +33,7 @@
   const siteRoot="https://brad-hobbswd.github.io/bapbi/";
   const pagePath=(location.pathname.split("/").pop()||"index.html").toLowerCase();
   const keywordSets={
-   "index.html":"Bethesda Apostolic Pentecostal Bible Institute, BAPBI, Apostolic Pentecostal Bible school, oneness of God, one God revealed in Jesus Christ, biblical truth, Bible study, Christian discipleship, spiritual growth, Lexington Kentucky",
+   "index.html":"Bethesda Apostolic Pentecostal Bible Institute, BAPBI, Apostolic Pentecostal Bible school, oneness of God, one God revealed in Jesus Christ, biblical truth, Bible study, Christian discipleship, spiritual growth, Lexington Kentucky, LGBTQIA+ welcome, LGBTQIA+ Christian faith, gay Christian, queer Christian, faith and identity, Christian belonging",
    "beliefs.html":"oneness of God, one God, deity of Jesus Christ, Godhead, Apostolic doctrine, Deuteronomy 6:4, Isaiah 9:6, Colossians 2:9, Jesus name baptism, Holy Ghost, Christian holiness",
    "apostolic-foundations.html":"Apostolic foundations, Apostolic doctrine, Acts 2:38, Acts 2:42, repentance, baptism in Jesus name, Holy Ghost, salvation, one God",
    "curriculum.html":"Apostolic Bible institute curriculum, biblical education, Bible courses, oneness of God, Jesus Christ, Acts 2:37-42",
@@ -42,7 +42,7 @@
    "student-portal.html":"BAPBI student portal, class recordings, weekly assignments, study guides, course materials",
    "enrollment.html":"Apostolic Bible institute enrollment, Christian education admissions, BAPBI application",
    "schedule.html":"BAPBI calendar, church schedule, Bible study, prayer, worship, Bethesda Tabernacle",
-   "contact.html":"contact BAPBI, Bethesda Apostolic Pentecostal Bible Institute, Lexington Kentucky"
+   "contact.html":"contact BAPBI, Bethesda Apostolic Pentecostal Bible Institute, Lexington Kentucky, LGBTQIA+ welcome, LGBTQIA+ Christian faith, faith and identity, Christian belonging"
   };
   const keywords=keywordSets[pagePath]||"Bethesda Apostolic Pentecostal Bible Institute, BAPBI, Apostolic faith, biblical teaching, Jesus Christ, Bible study, Christian growth";
   let keywordMeta=document.querySelector('meta[name="keywords"]');
