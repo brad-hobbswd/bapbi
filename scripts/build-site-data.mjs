@@ -4,8 +4,27 @@ import { execFileSync } from "node:child_process";
 
 const root=process.cwd();
 const skipDirs=new Set([".git",".github","node_modules","vendor"]);
-const excludedFiles=new Set(["news.html"]);
+const excludedFiles=new Set([]);
 const pages=[];
+const keywordRules=[
+ [/^index\.html$/i,["BAPBI","Bethesda Apostolic Pentecostal Bible Institute","Apostolic Pentecostal Bible school","oneness of God","one God revealed in Jesus Christ","Jesus name","biblical truth","Bible study","Christian discipleship","spiritual growth","Lexington Kentucky"]],
+ [/beliefs\.html$/i,["oneness of God","one God","deity of Jesus Christ","Godhead","Apostolic doctrine","Deuteronomy 6:4","Isaiah 9:6","Colossians 2:9","Jesus name baptism","Holy Ghost","holiness"]],
+ [/apostolic-foundations\.html$/i,["Apostolic foundations","Apostolic doctrine","Acts 2:38","Acts 2:42","repentance","baptism in Jesus name","Holy Ghost","salvation","one God"]],
+ [/curriculum\.html$/i,["Apostolic Bible institute curriculum","biblical education","Bible courses","oneness of God","Jesus Christ","Acts 2:37-42"]],
+ [/courses\.html$/i,["Apostolic Bible courses","Bible study","spiritual authority","Christian education","biblical teaching"]],
+ [/spiritual-authority\.html$/i,["spiritual authority","biblical leadership","Christian accountability","submission","John Bevere Undercover","Christian living"]],
+ [/resources\.html$/i,["Bible study resources","Apostolic teaching","Jesus name","biblical doctrine","video lessons","study guides"]],
+ [/student-portal\.html$/i,["BAPBI student portal","class recordings","weekly assignments","study guides","course materials"]],
+ [/enrollment\.html$/i,["Apostolic Bible institute enrollment","Christian education admissions","BAPBI application"]],
+ [/schedule\.html$/i,["BAPBI calendar","church schedule","Bible study","prayer","worship","Bethesda Tabernacle"]],
+ [/contact\.html$/i,["contact BAPBI","Bethesda Apostolic Pentecostal Bible Institute","Lexington Kentucky"]],
+ [/news\.html$/i,["BAPBI news","Bible institute announcements","Apostolic Pentecostal updates"]],
+ [/^week-\d+\.html$/i,["weekly Bible lesson","Apostolic Bible study","course lesson","Scripture study"]],
+ [/^recording-week-\d+\.html$/i,["Bible class recording","Apostolic teaching video","weekly class recording","Bible lesson replay"]],
+ [/^(fall|winter)-/i,["semester course materials","Bible study recordings","weekly assignments","study guides","student resources"]],
+ [/\.html$/i,["Bethesda Apostolic Pentecostal Bible Institute","BAPBI","biblical teaching","Apostolic faith","Jesus Christ","Bible study"]]
+];
+function keywordsFor(url){return keywordRules.find(([pattern])=>pattern.test(url))?.[1]||["BAPBI","Apostolic faith","biblical teaching","Jesus Christ","Bible study"];}
 function walk(dir){
  for(const item of fs.readdirSync(dir,{withFileTypes:true})){
   if(item.name.startsWith(".") || skipDirs.has(item.name)) continue;
@@ -18,7 +37,7 @@ function walk(dir){
   const title=(html.match(/<title[^>]*>([\s\S]*?)<\/title>/i)?.[1]||rel.replace(/\.html$/,"")).replace(/<[^>]+>/g," ").replace(/\s+/g," ").trim();
   const main=html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/i)?.[1]||html;
   const text=main.replace(/<(script|style)\b[^>]*>[\s\S]*?<\/\1>/gi," ").replace(/<[^>]+>/g," ").replace(/&nbsp;|&#160;/gi," ").replace(/&amp;/gi,"&").replace(/&quot;/gi,'"').replace(/&#39;|&apos;/gi,"'").replace(/\s+/g," ").trim();
-  pages.push({title,url:rel,content:text.slice(0,12000)});
+  pages.push({title,url:rel,keywords:keywordsFor(rel),content:text.slice(0,12000)});
  }
 }
 walk(root);
@@ -26,7 +45,7 @@ pages.sort((a,b)=>a.title.localeCompare(b.title));
 fs.mkdirSync(path.join(root,"assets/data"),{recursive:true});
 fs.writeFileSync(path.join(root,"assets/data/search-index.json"),JSON.stringify({generatedAt:new Date().toISOString(),pages},null,2)+"\n");
 const siteUrl="https://brad-hobbswd.github.io/bapbi/";
-const sitemap=["<?xml version="1.0" encoding="UTF-8"?>","<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">",...pages.map(page=>"  <url><loc>"+siteUrl+page.url+"</loc></url>"),"</urlset>"].join("\n");
+const sitemap=['<?xml version="1.0" encoding="UTF-8"?>','<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',...pages.map(page=>"  <url><loc>"+siteUrl+page.url+"</loc></url>"),"</urlset"].join("\n");
 fs.writeFileSync(path.join(root,"sitemap.xml"),sitemap+"\n");
 fs.writeFileSync(path.join(root,"robots.txt"),"User-agent: *\nAllow: /\nSitemap: "+siteUrl+"sitemap.xml\n");
 
