@@ -46,3 +46,20 @@
 /* Quiet, non-linked designer attribution in the shared footer. */
 .bapbi-design-credit{width:min(1450px,100%);margin:12px auto 0;padding:12px 18px 16px;border-top:1px solid #d9e8ed;color:#647b8d;text-align:center;font:400 .76rem/1.5 Arial,Helvetica,sans-serif;letter-spacing:.01em}
 .bapbi-design-credit strong{color:#244e70;font-weight:700}
+
+
+/* Header identity is a home link, styled as branding rather than a text hyperlink. */
+.site-header .identity,
+.site-header .identity:link,
+.site-header .identity:visited,
+.site-header .identity:hover,
+.site-header .identity:active,
+.masthead .bapbi-home-banner-link,
+.masthead .bapbi-home-banner-link:hover,
+header .bapbi-home-banner-link,
+header .bapbi-home-banner-link:hover{color:inherit!important;text-decoration:none!important;border:0!important;box-shadow:none!important}
+.site-header .identity strong,
+.site-header .identity small{text-decoration:none!important;border-bottom:0!important}
+.site-header .identity:hover strong,
+.site-header .identity:hover small{text-decoration:none!important;border-bottom:0!important}
+@media(min-width:901px){.site-header .menu-toggle{display:none!important}}
