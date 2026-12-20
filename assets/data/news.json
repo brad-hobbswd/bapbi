@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-20T14:29:29.174Z",
+  "updatedAt": "2026-12-20T14:33:46.836Z",
   "items": [
+    {
+      "id": "03c35ac",
+      "referenceNumber": 49,
+      "date": "2026-12-20T09:33:33-05:00",
+      "title": "Keep BAPBI identity separate from Bethesda Tabernacle resource",
+      "summary": "Published updates to About.",
+      "links": [
+        {
+          "url": "about.html",
+          "label": "About"
+        }
+      ]
+    },
     {
       "id": "1d0c686",
       "referenceNumber": 48,
