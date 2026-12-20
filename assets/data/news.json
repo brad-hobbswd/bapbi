@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-20T14:26:16.672Z",
+  "updatedAt": "2026-12-20T14:29:29.174Z",
   "items": [
+    {
+      "id": "1d0c686",
+      "referenceNumber": 48,
+      "date": "2026-12-20T09:29:17-05:00",
+      "title": "Use Bethesda Tabernacle globe crest on about.html",
+      "summary": "Published updates to About.",
+      "links": [
+        {
+          "url": "about.html",
+          "label": "About"
+        }
+      ]
+    },
     {
       "id": "449b2b4",
       "referenceNumber": 47,
