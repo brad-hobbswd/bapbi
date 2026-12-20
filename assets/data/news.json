@@ -1,6 +1,13 @@
 {
-  "updatedAt": "2026-12-20T01:11:56.090Z",
+  "updatedAt": "2026-12-20T01:14:51.308Z",
   "items": [
+    {
+      "id": "e0b18e7",
+      "date": "2026-12-19T20:14:40-05:00",
+      "title": "Fix line breaks in page feedback email template",
+      "summary": "A website design or functionality update was published.",
+      "links": []
+    },
     {
       "id": "55c0814",
       "date": "2026-12-19T20:11:44-05:00",
