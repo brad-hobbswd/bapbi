@@ -7,8 +7,8 @@ const skipDirs=new Set([".git",".github","node_modules","vendor"]);
 const excludedFiles=new Set([]);
 const pages=[];
 const keywordRules=[
- [/^index\.html$/i,["BAPBI","Bethesda Apostolic Pentecostal Bible Institute","Apostolic Pentecostal Bible school","oneness of God","one God revealed in Jesus Christ","Jesus name","biblical truth","Bible study","Christian discipleship","spiritual growth","Lexington Kentucky"]],
- [/beliefs\.html$/i,["oneness of God","one God","deity of Jesus Christ","Godhead","Apostolic doctrine","Deuteronomy 6:4","Isaiah 9:6","Colossians 2:9","Jesus name baptism","Holy Ghost","holiness"]],
+ [/^index\.html$/i,["BAPBI","Bethesda Apostolic Pentecostal Bible Institute","Apostolic Pentecostal Bible school","oneness of God","one God revealed in Jesus Christ","Jesus name","biblical truth","Bible study","Christian discipleship","spiritual growth","Lexington Kentucky","LGBTQIA+ Christian","LGBTQIA+ and faith","gay Christian","queer Christian","Christian belonging","faith and identity","safe place to ask questions","Jesus welcomes all"]],
+ [/beliefs\.html$/i,["oneness of God","one God","deity of Jesus Christ","Godhead","Apostolic doctrine","Deuteronomy 6:4","Isaiah 9:6","Colossians 2:9","Jesus name baptism","Holy Ghost","holiness","LGBTQIA+ and Christian faith","faith and identity","Christian belonging"]],
  [/apostolic-foundations\.html$/i,["Apostolic foundations","Apostolic doctrine","Acts 2:38","Acts 2:42","repentance","baptism in Jesus name","Holy Ghost","salvation","one God"]],
  [/curriculum\.html$/i,["Apostolic Bible institute curriculum","biblical education","Bible courses","oneness of God","Jesus Christ","Acts 2:37-42"]],
  [/courses\.html$/i,["Apostolic Bible courses","Bible study","spiritual authority","Christian education","biblical teaching"]],
@@ -22,7 +22,7 @@ const keywordRules=[
  [/^week-\d+\.html$/i,["weekly Bible lesson","Apostolic Bible study","course lesson","Scripture study"]],
  [/^recording-week-\d+\.html$/i,["Bible class recording","Apostolic teaching video","weekly class recording","Bible lesson replay"]],
  [/^(fall|winter)-/i,["semester course materials","Bible study recordings","weekly assignments","study guides","student resources"]],
- [/\.html$/i,["Bethesda Apostolic Pentecostal Bible Institute","BAPBI","biblical teaching","Apostolic faith","Jesus Christ","Bible study"]]
+ [/\.html$/i,["Bethesda Apostolic Pentecostal Bible Institute","BAPBI","biblical teaching","Apostolic faith","Jesus Christ","Bible study","LGBTQIA+ Christian","Christian belonging","faith and identity","gay Christian","queer Christian","safe place to ask questions"]]
 ];
 function keywordsFor(url){return keywordRules.find(([pattern])=>pattern.test(url))?.[1]||["BAPBI","Apostolic faith","biblical teaching","Jesus Christ","Bible study"];}
 function walk(dir){
