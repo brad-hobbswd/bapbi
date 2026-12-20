@@ -12,7 +12,7 @@
   '2026-12-20':[['','Church Christmas Dinner · Following Sunday morning worship','special']],
   '2026-12-24':[['','Christmas Eve','special']],
   '2026-12-25':[['','Christmas Day','special']],
-  '2026-12-31':[['','Rooted Men’s Life Group · May be cancelled for Watch Night','special'],['8:30 PM – 12:01 AM','New Year’s Eve · Watch Night Service','special']]
+  '2026-12-31':[['8:30 PM – 12:01 AM','New Year’s Eve · Watch Night Service','special']]
  };
  const weekly={
   0:[['10:00 AM','Recovery Ministry',''],['11:00 AM','Morning Worship',''],['12:00 PM','BethesdaKidz','']],
@@ -29,7 +29,8 @@
   const cell=document.createElement('div');cell.className='calendar-day'+(day===now.getDate()?' today':'');
   const number=document.createElement('div');number.className='day-number';number.textContent=day;cell.appendChild(number);
   const dateKey=year+'-'+String(month+1).padStart(2,'0')+'-'+String(day).padStart(2,'0');
-  [...(weekly[weekday]||[]),...(specialEvents[dateKey]||[])].forEach(item=>{
+  const dayEvents=(weekly[weekday]||[]).map(item=>dateKey==='2026-12-31'&&item[1]==='Rooted Men’s Life Group'?[item[0],item[1]+' · May be cancelled for Watch Night',item[2]]:item);
+  [...dayEvents,...(specialEvents[dateKey]||[])].forEach(item=>{
    const event=document.createElement('div');event.className='calendar-event '+item[2];
    const title=document.createElement('strong');title.textContent=item[1];event.appendChild(title);
    const time=document.createElement('small');time.textContent=item[0]||'Special guest';event.appendChild(time);
