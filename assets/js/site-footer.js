@@ -100,7 +100,47 @@
   const pageTitle=document.title || current;
   const pageUrl=location.href;
   const feedbackSubject="BAPBI Website Feedback: "+pageTitle;
-  const feedbackBody="Hello BAPBI Support,\\n\\nI would like to share feedback or request support regarding this page.\\n\\nPage: "+pageTitle+"\\nURL: "+pageUrl+"\\n\\nMy feedback or question:\\n";
+  const feedbackBody=[
+   "Hello BAPBI Support,",
+   "",
+   "I am contacting you about the following page:",
+   "Page title: "+pageTitle,
+   "Page URL: "+pageUrl,
+   "Date reported: "+new Date().toLocaleString(),
+   "",
+   "FEEDBACK DETAILS",
+   "Type of feedback (choose one):",
+   "[ ] Website problem or error",
+   "[ ] Page content correction or update",
+   "[ ] Suggestion for improvement",
+   "[ ] Question about this page",
+   "[ ] Accessibility or mobile display issue",
+   "[ ] Other",
+   "",
+   "What were you trying to do?",
+   "",
+   "What happened, or what would you like to share?",
+   "",
+   "What did you expect to happen?",
+   "",
+   "Steps to reproduce the problem (if applicable):",
+   "1.",
+   "2.",
+   "3.",
+   "",
+   "Device and browser (for technical issues):",
+   "",
+   "How urgent is this? (Low / Normal / Time-sensitive):",
+   "",
+   "Your name (optional):",
+   "Your preferred reply email (optional):",
+   "",
+   "Additional details:",
+   "",
+   "You may attach a screenshot to this email if it helps explain the issue.",
+   "",
+   "Thank you."
+  ].join("\\n");
   support.addEventListener("click",event=>{
    event.preventDefault();
    const mailto="mailto:bapbiweb@icloud.com?subject="+encodeURIComponent(feedbackSubject)+"&body="+encodeURIComponent(feedbackBody);
