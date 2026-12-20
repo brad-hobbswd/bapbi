@@ -84,26 +84,39 @@
   footer.className="bapbi-footer";
   footer.innerHTML=`
    <div class="bapbi-footer-inner">
-    <div class="bapbi-footer-brand">
-     <img class="bapbi-footer-logo" src="assets/images/72AF1824-7EE2-475B-BFF0-A511C5779FD7.png" alt="BAPBI institute logo">
-     <div><div class="bapbi-footer-name">Bethesda Apostolic Pentecostal Bible Institute</div><span class="bapbi-footer-tagline">Equipping Believers<br>Building Leaders<br>Advancing the Kingdom</span></div>
+    <section class="bapbi-footer-brand" aria-label="Bethesda Bible Institute">
+     <img class="bapbi-footer-logo" src="assets/images/72AF1824-7EE2-475B-BFF0-A511C5779FD7.png" alt="Bethesda Apostolic Pentecostal Bible Institute logo">
+     <div class="bapbi-footer-brand-copy">
+      <div class="bapbi-footer-name">Bethesda Apostolic Pentecostal Bible Institute</div>
+      <span class="bapbi-footer-tagline">Equipping Believers<br>Building Leaders<br>Advancing the Kingdom</span>
+     </div>
+    </section>
+    <nav class="bapbi-footer-explore" aria-label="Explore BAPBI">
+     <h2 class="bapbi-footer-heading">Explore BAPBI</h2>
+     <div class="bapbi-footer-links">
+      <a href="about.html">About BAPBI</a><a href="beliefs.html">Our Beliefs</a>
+      <a href="curriculum.html">Academics</a><a href="courses.html">Courses</a>
+      <a href="leadership.html">Faculty</a><a href="enrollment.html">Admissions</a>
+      <a href="student-portal.html">Student Portal</a><a href="schedule.html">Calendar</a>
+      <a href="news.html">News &amp; Updates</a><a href="resources.html">Resources</a>
+      <a href="contact.html">Contact &amp; Connect</a>
+     </div>
+    </nav>
+    <section class="bapbi-footer-connect" aria-label="Connect and information">
+     <h2 class="bapbi-footer-heading">Connect &amp; Information</h2>
+     <ul class="bapbi-footer-contact-links">
+      <li><a href="https://mercyforyou.org/" target="_blank" rel="noopener noreferrer">Bethesda Tabernacle</a></li>
+      <li><a href="https://www.facebook.com/profile.php?id=61586495520132" target="_blank" rel="noopener noreferrer">BAPBI on Facebook</a></li>
+     </ul>
+    </section>
+    <div class="bapbi-footer-bottom">
+     <div class="bapbi-footer-legal"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="copyright.html">Copyright</a><a href="LICENSE">License</a></div>
+     <span class="bapbi-footer-copyright">© 2026 Bethesda Apostolic Pentecostal Bible Institute. All rights reserved.</span>
+     <span class="bapbi-footer-motto">For the Kingdom. For His Glory.</span>
     </div>
-    <div><strong class="bapbi-footer-heading">Explore BAPBI</strong><div class="bapbi-footer-links">
-     <a href="about.html">About BAPBI</a><a href="beliefs.html">Our Beliefs</a>
-     <a href="curriculum.html">Academics</a><a href="courses.html">Courses</a>
-     <a href="leadership.html">Faculty</a><a href="enrollment.html">Admissions</a>
-     <a href="student-portal.html">Student Portal</a><a href="schedule.html">Calendar</a>
-     <a href="news.html">News & Updates</a><a href="resources.html">Resources</a><a href="contact.html">Contact & Connect</a>
-    </div></div>
-    <div><strong class="bapbi-footer-heading">Connect & Information</strong>
-     <p><a href="https://mercyforyou.org/" target="_blank" rel="noopener noreferrer">Bethesda Tabernacle</a></p>
-     <p><a href="https://www.facebook.com/profile.php?id=61586495520132" target="_blank" rel="noopener noreferrer">BAPBI on Facebook</a></p>
-     <p><a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></p>
-     <p><a href="copyright.html">Copyright</a> · <a href="LICENSE">License</a></p>
-    </div>
-    <div class="bapbi-footer-bottom"><span>© 2026 Bethesda Apostolic Pentecostal Bible Institute. All rights reserved.</span><span>For the Kingdom. For His Glory.</span></div>
     <div class="bapbi-design-credit">Website designed and developed by <a href="https://brad-hobbswd.github.io/brad-hobbswd/" aria-label="Visit Brad Hobbs Web Design homepage">Brad Hobbs Web Design</a></div>
    </div>`;
+
   // Page-specific support and feedback link, available throughout the site.
   const support=document.createElement("a");
   support.className="bapbi-page-support";
