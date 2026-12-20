@@ -62,3 +62,9 @@ footer{background:#06264d;color:#e8f4fc;padding:28px 20px;text-align:center;bord
 .masthead .banner-inner{padding-block:18px!important}
 @media(max-width:900px){.masthead .banner-inner{padding-block:14px!important}}
 @media(max-width:600px){.masthead .banner-inner{padding-block:10px!important}}
+
+
+/* Remove the added white bands around the homepage banner */
+.masthead{background:#062b59!important;padding:0!important;border-bottom:0!important}
+.masthead .banner-inner{padding:0!important;margin:0!important;background:#062b59!important}
+.masthead .banner-inner img{margin:0!important;vertical-align:top}
