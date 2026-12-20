@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-20T14:17:54.648Z",
+  "updatedAt": "2026-12-20T14:21:28.600Z",
   "items": [
+    {
+      "id": "449b2b4",
+      "referenceNumber": 47,
+      "date": "2026-12-20T09:21:16-05:00",
+      "title": "Enforce consistent BAPBI typography sitewide",
+      "summary": "A website design or functionality update was published.",
+      "links": []
+    },
     {
       "id": "20ba6e2",
       "referenceNumber": 46,
