@@ -32,38 +32,6 @@ footer{background:#06264d;color:#e8f4fc;padding:28px 20px;text-align:center;bord
 @media(max-width:600px){.topline{height:5px;width:100%}.masthead{width:100%;margin:0;padding:0;border-bottom:4px solid var(--navy);background:#fff;overflow:hidden}.banner-inner{display:block;width:100%;max-width:none;margin:0;padding:0;gap:0;line-height:0}.banner-inner img{display:block;width:100%;max-width:none;height:auto;max-height:none;object-fit:contain;object-position:center;margin:0;padding:0}.logo-wrap img{max-height:none;width:100%}.brand-copy h1{font-size:clamp(2.3rem,11vw,3.5rem)}.brand-copy .subtitle{font-size:.82rem;letter-spacing:.1em}.institute-ribbon{font-size:1.25rem;padding:6px 17px}.tagline{font-size:.78rem;line-height:1.6}.tagline b{padding:0 4px}.nav-inner{display:grid;grid-template-columns:repeat(2,1fr)}.nav-inner a{font-size:.78rem;border-top:1px solid #ffffff20;padding:12px 5px}.shortcut-grid{grid-template-columns:repeat(2,1fr);padding:10px 0}.shortcut{padding:17px 8px}.shortcut:nth-child(3){border-right:1px solid #a9c2d2}.shortcut:nth-child(2n){border-right:0}.shortcut:nth-child(4){border-bottom:1px solid #a9c2d2}.shortcut:nth-child(3){border-bottom:1px solid #a9c2d2}.shortcut svg{width:45px;height:45px}.feature-inner{grid-template-columns:1fr}.welcome{padding:45px 18px}}
 
 
-/* Homepage banner: increase vertical presence while keeping artwork centered */
-.masthead .banner-inner{height:340px;overflow:hidden;background:#fff;display:flex;align-items:center;justify-content:center}
-.masthead .banner-inner img{display:block;width:100%;height:100%;object-fit:contain;object-position:center}
-@media(max-width:900px){
- .masthead .banner-inner{height:270px}
-}
-@media(max-width:600px){
- .masthead .banner-inner{height:210px}
- .masthead .banner-inner img{height:100%;object-fit:contain;object-position:center}
-}
-
-
-/* Banner visibility fix: remove fixed-height clipping and show full source artwork */
-.masthead{height:auto!important;min-height:0!important;overflow:visible!important}
-.masthead .banner-inner{display:block!important;width:100%!important;height:auto!important;min-height:0!important;max-height:none!important;overflow:visible!important;line-height:0!important}
-.masthead .banner-inner img{display:block!important;width:100%!important;height:auto!important;min-height:0!important;max-height:none!important;object-fit:initial!important;object-position:center!important;position:static!important;transform:none!important}
-@media(max-width:900px){
- .masthead .banner-inner{height:auto!important}
- .masthead .banner-inner img{height:auto!important}
-}
-@media(max-width:600px){
- .masthead .banner-inner{height:auto!important}
- .masthead .banner-inner img{height:auto!important}
-}
-
-
-/* Give the homepage banner a little more vertical breathing room without cropping the artwork */
-.masthead .banner-inner{padding-block:18px!important}
-@media(max-width:900px){.masthead .banner-inner{padding-block:14px!important}}
-@media(max-width:600px){.masthead .banner-inner{padding-block:10px!important}}
-
-
 /* Remove the added white bands around the homepage banner */
 .masthead{background:#062b59!important;padding:0!important;border-bottom:0!important}
 .masthead .banner-inner{padding:0!important;margin:0!important;background:#062b59!important}
