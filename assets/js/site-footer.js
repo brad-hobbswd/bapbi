@@ -90,6 +90,7 @@
      <p><a href="copyright.html">Copyright</a> · <a href="LICENSE">License</a></p>
     </div>
     <div class="bapbi-footer-bottom"><span>© 2026 Bethesda Apostolic Pentecostal Bible Institute. All rights reserved.</span><span>For the Kingdom. For His Glory.</span></div>
+    <div class="bapbi-design-credit">Website designed and developed by <strong>Brad Hobbs Web Design</strong></div>
    </div>`;
   // Page-specific support and feedback link, available throughout the site.
   const support=document.createElement("a");
