@@ -12,7 +12,7 @@
   '2026-12-20':[['','Church Christmas Dinner · Following Sunday morning worship','special']],
   '2026-12-24':[['','Christmas Eve','special']],
   '2026-12-25':[['','Christmas Day','special']],
-  '2026-12-31':[['8:30 PM – 12:01 AM','New Year’s Eve · Watch Night Service','special']]
+  '2026-12-31':[['','Rooted Men’s Life Group · May be cancelled for Watch Night','special'],['8:30 PM – 12:01 AM','New Year’s Eve · Watch Night Service','special']]
  };
  const weekly={
   0:[['10:00 AM','Recovery Ministry',''],['11:00 AM','Morning Worship',''],['12:00 PM','BethesdaKidz','']],
