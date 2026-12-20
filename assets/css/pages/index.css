@@ -56,3 +56,9 @@ footer{background:#06264d;color:#e8f4fc;padding:28px 20px;text-align:center;bord
  .masthead .banner-inner{height:auto!important}
  .masthead .banner-inner img{height:auto!important}
 }
+
+
+/* Give the homepage banner a little more vertical breathing room without cropping the artwork */
+.masthead .banner-inner{padding-block:18px!important}
+@media(max-width:900px){.masthead .banner-inner{padding-block:14px!important}}
+@media(max-width:600px){.masthead .banner-inner{padding-block:10px!important}}
