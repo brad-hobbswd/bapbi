@@ -42,3 +42,17 @@ footer{background:#06264d;color:#e8f4fc;padding:28px 20px;text-align:center;bord
  .masthead .banner-inner{height:210px}
  .masthead .banner-inner img{height:100%;object-fit:contain;object-position:center}
 }
+
+
+/* Banner visibility fix: remove fixed-height clipping and show full source artwork */
+.masthead{height:auto!important;min-height:0!important;overflow:visible!important}
+.masthead .banner-inner{display:block!important;width:100%!important;height:auto!important;min-height:0!important;max-height:none!important;overflow:visible!important;line-height:0!important}
+.masthead .banner-inner img{display:block!important;width:100%!important;height:auto!important;min-height:0!important;max-height:none!important;object-fit:initial!important;object-position:center!important;position:static!important;transform:none!important}
+@media(max-width:900px){
+ .masthead .banner-inner{height:auto!important}
+ .masthead .banner-inner img{height:auto!important}
+}
+@media(max-width:600px){
+ .masthead .banner-inner{height:auto!important}
+ .masthead .banner-inner img{height:auto!important}
+}
