@@ -91,6 +91,22 @@
     </div>
     <div class="bapbi-footer-bottom"><span>© 2026 Bethesda Apostolic Pentecostal Bible Institute. All rights reserved.</span><span>For the Kingdom. For His Glory.</span></div>
    </div>`;
+  // Page-specific support and feedback link, available throughout the site.
+  const support=document.createElement("a");
+  support.className="bapbi-page-support";
+  support.href="mailto:bapbiweb@icloud.com";
+  support.setAttribute("aria-label","Send feedback or request support about this page by email");
+  support.innerHTML='<span class="bapbi-support-icon" aria-hidden="true">?</span><span class="bapbi-support-copy"><strong>Support</strong><small>Feedback on this page</small></span>';
+  const pageTitle=document.title || current;
+  const pageUrl=location.href;
+  const feedbackSubject="BAPBI Website Feedback: "+pageTitle;
+  const feedbackBody="Hello BAPBI Support,\\n\\nI would like to share feedback or request support regarding this page.\\n\\nPage: "+pageTitle+"\\nURL: "+pageUrl+"\\n\\nMy feedback or question:\\n";
+  support.addEventListener("click",event=>{
+   event.preventDefault();
+   const mailto="mailto:bapbiweb@icloud.com?subject="+encodeURIComponent(feedbackSubject)+"&body="+encodeURIComponent(feedbackBody);
+   window.location.href=mailto;
+  });
+  document.body.append(support);
  };
  if(document.readyState==="loading") document.addEventListener("DOMContentLoaded",renderSharedChrome,{once:true});
  else renderSharedChrome();
