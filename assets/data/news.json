@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-20T13:45:08.673Z",
+  "updatedAt": "2026-12-20T13:46:58.325Z",
   "items": [
+    {
+      "id": "d52af85",
+      "referenceNumber": 38,
+      "date": "2026-12-20T08:46:29-05:00",
+      "title": "Add calendar subject-to-change and update notice",
+      "summary": "Published updates to Schedule.",
+      "links": [
+        {
+          "url": "schedule.html",
+          "label": "Schedule"
+        }
+      ]
+    },
     {
       "id": "11c2589",
       "referenceNumber": 37,
