@@ -118,3 +118,7 @@ main img,main video,main iframe{max-width:100%;height:auto}
 /* Footer credit uses the same full-width alignment rail on every page. */
 .bapbi-design-credit{width:100%!important;max-width:100%!important;margin:12px 0 0!important;padding:12px 4% 16px!important;border:0!important;text-align:center!important}
 .bapbi-design-credit a,.bapbi-design-credit a:link,.bapbi-design-credit a:visited,.bapbi-design-credit a:hover,.bapbi-design-credit a:focus,.bapbi-design-credit a:active{text-decoration:none!important;border:0!important;border-bottom:0!important;box-shadow:none!important}
+
+/* Footer credit spans the complete footer grid, centered on the site axis. */
+.bapbi-footer-inner>.bapbi-design-credit{grid-column:1/-1!important;grid-row:auto!important;justify-self:stretch!important;align-self:stretch!important;width:100%!important;max-width:none!important;margin:14px 0 0!important;padding:12px 0 16px!important;text-align:center!important;box-sizing:border-box!important}
+.bapbi-footer-inner>.bapbi-footer-bottom{grid-column:1/-1!important;width:100%!important;box-sizing:border-box!important}
