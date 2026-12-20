@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-20T14:45:02.259Z",
+  "updatedAt": "2026-12-20T14:53:58.058Z",
   "items": [
+    {
+      "id": "38fc94d",
+      "referenceNumber": 52,
+      "date": "2026-12-20T09:53:46-05:00",
+      "title": "Add LGBTQIA+ discovery terms to BAPBI page metadata",
+      "summary": "A website design or functionality update was published.",
+      "links": []
+    },
     {
       "id": "e2ce091",
       "referenceNumber": 51,
