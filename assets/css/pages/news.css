@@ -47,3 +47,6 @@
 .bapbi-news-entry-links{display:flex;flex-wrap:wrap;gap:8px 14px;margin-top:auto;padding-top:10px;border-top:1px solid #e4eef4;width:100%}
 .bapbi-news-entry-links a{font-size:.86rem}
 @media(max-width:560px){.bapbi-news-feed{grid-template-columns:1fr}.bapbi-news-entry{min-height:0}}
+
+.bapbi-news-entry-meta{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;width:100%}
+.bapbi-news-reference{display:inline-flex;align-items:center;padding:5px 8px;border:1px solid #b9dce8;border-radius:5px;background:#eaf7fc;color:#0755a0;font:900 .68rem/1.2 Arial,Helvetica,sans-serif;letter-spacing:.045em}
