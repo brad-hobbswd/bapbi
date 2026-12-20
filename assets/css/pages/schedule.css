@@ -42,3 +42,8 @@
 .calendar-event.christmas{border-left-color:#d98f98;background:#fff0f1;color:#873f49}
 .calendar-event.christmas strong{color:#9f4652}
 .calendar-event.christmas small{color:#87545b}
+
+
+/* Group the Sunday schedule into one clear weekly card */
+.event-row.sunday-gatherings .sunday-time{display:block;margin-top:5px;color:var(--muted);font-size:.9rem}
+.event-row.sunday-gatherings .sunday-time b{color:var(--navy)}
