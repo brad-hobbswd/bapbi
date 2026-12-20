@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-20T07:36:44.312Z",
+  "updatedAt": "2026-12-20T07:42:50.821Z",
   "items": [
+    {
+      "id": "be9253f",
+      "referenceNumber": 36,
+      "date": "2026-12-20T02:42:38-05:00",
+      "title": "Add Christmas and Watch Night events to calendar",
+      "summary": "A website design or functionality update was published.",
+      "links": []
+    },
     {
       "id": "68e84a1",
       "referenceNumber": 35,
