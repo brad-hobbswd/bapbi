@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-20T01:58:32.878Z",
+  "updatedAt": "2026-12-20T02:16:49.079Z",
   "items": [
+    {
+      "id": "59a4c7f",
+      "referenceNumber": 28,
+      "date": "2026-12-19T21:16:36-05:00",
+      "title": "Refresh shared footer stylesheet cache version",
+      "summary": "A website design or functionality update was published.",
+      "links": []
+    },
     {
       "id": "4ebd2cf",
       "referenceNumber": 27,
