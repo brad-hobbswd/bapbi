@@ -75,3 +75,45 @@
  .news-hero{padding-top:52px;padding-bottom:60px}
  .news-subscribe-inner{min-height:0}
 }
+
+
+/* News page: match the shared About BAPBI page system */
+.news-hero.page-hero{
+  background:linear-gradient(115deg,#eaf6fc 0%,#fff 55%,#e8f7fa 100%);
+  color:#203247;
+  padding:70px 0 64px;
+  border-bottom:5px solid #00a9dc;
+}
+.news-hero.page-hero:after{
+  content:"";position:absolute;bottom:0;left:0;width:100%;height:6px;
+  background:#a8e500;border-radius:0;box-shadow:none;
+}
+.news-hero.page-hero:before{display:none}
+.news-hero .news-hero-water{display:none}
+.news-hero .news-hero-content{width:min(1120px,92%);margin-inline:auto}
+.news-hero .eyebrow{color:#0783b9}
+.news-hero.page-hero h1{
+  max-width:900px;margin:18px 0 14px;color:#062b59;
+  font:900 clamp(2.5rem,5vw,4rem)/1.2 Georgia,'Times New Roman',serif;
+  letter-spacing:0;
+}
+.news-hero.page-hero h1 span{color:#65a900}
+.news-hero.page-hero p{max-width:820px;margin:0;color:#526b80;font-size:1.12rem;line-height:1.7}
+.news-hero .news-button{margin-top:25px;background:#0755a0;color:#fff;box-shadow:none;border-radius:4px}
+.news-hero .news-button:hover{background:#062b59}
+.news-intro.section{width:min(1120px,92%);padding:68px 0 34px;align-items:center}
+.news-intro .news-eyebrow{color:#0783b9}
+.news-intro h2,.news-subscribe h2{font-family:Georgia,'Times New Roman',serif}
+.news-grid{width:min(1120px,92%);padding:12px 0 68px;gap:18px}
+.news-card{border-radius:5px;box-shadow:0 5px 18px #062b5910}
+.news-card h3,.bapbi-news-entry h4{font-family:Georgia,'Times New Roman',serif}
+.news-subscribe{background:linear-gradient(120deg,#eaf6fc,#f8fcff);border-top:1px solid #d8e7ef;border-bottom:5px solid #a8e500}
+.news-subscribe-inner{width:min(1120px,92%);padding:48px 0}
+.news-subscribe .news-eyebrow{color:#0783b9}
+.news-button-light{background:#0755a0}
+.news-button-light:hover{background:#062b59}
+@media(max-width:760px){
+ .news-hero.page-hero{padding:52px 0 48px}
+ .news-intro.section{padding:48px 0 28px}
+ .news-subscribe-inner{padding:38px 0}
+}
