@@ -36,3 +36,9 @@
 @media(max-width:900px){.nav-inner{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:100%}.nav-inner>a{white-space:normal;min-height:46px}}
 @media(max-width:760px){.header-inner{width:92%;min-height:78px}.identity img{width:62px;height:62px;flex-basis:62px}.identity-copy strong{font-size:1.05rem}.identity-copy small{font-size:.48rem;letter-spacing:.04em}.menu-toggle{display:block}.navline:not(.open){display:none}.navline.open{display:block}.nav-inner{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:100%}.nav-inner>a{white-space:normal;padding:11px 6px;border-top:1px solid #ffffff20}}
 @media(max-width:420px){.identity{gap:8px}.identity img{width:54px;height:54px;flex-basis:54px}.identity-copy strong{font-size:.93rem}.identity-copy small{font-size:.42rem}}
+
+
+/* Christmas calendar event: soft pastel red */
+.calendar-event.christmas{border-left-color:#d98f98;background:#fff0f1;color:#873f49}
+.calendar-event.christmas strong{color:#9f4652}
+.calendar-event.christmas small{color:#87545b}
