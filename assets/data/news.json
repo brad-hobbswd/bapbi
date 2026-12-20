@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-20T14:14:57.193Z",
+  "updatedAt": "2026-12-20T14:17:54.648Z",
   "items": [
+    {
+      "id": "20ba6e2",
+      "referenceNumber": 46,
+      "date": "2026-12-20T09:17:32-05:00",
+      "title": "Standardize typography hierarchy across BAPBI pages",
+      "summary": "A website design or functionality update was published.",
+      "links": []
+    },
     {
       "id": "e2ced52",
       "referenceNumber": 45,
