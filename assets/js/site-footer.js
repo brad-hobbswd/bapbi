@@ -140,7 +140,7 @@
    "You may attach a screenshot to this email if it helps explain the issue.",
    "",
    "Thank you."
-  ].join("\\n");
+  ].join("\n");
   support.addEventListener("click",event=>{
    event.preventDefault();
    const mailto="mailto:bapbiweb@icloud.com?subject="+encodeURIComponent(feedbackSubject)+"&body="+encodeURIComponent(feedbackBody);
