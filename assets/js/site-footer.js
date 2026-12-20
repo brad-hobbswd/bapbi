@@ -25,7 +25,7 @@
  const addStyles=()=>{
   let link=[...document.querySelectorAll('link[rel="stylesheet"]')].find(item=>item.href.includes("assets/css/navigation.css"));
   if(!link){link=document.createElement("link");link.rel="stylesheet";document.head.append(link);}
-  link.href="assets/css/navigation.css?v=20261220-footer-grid-credit-7";
+  link.href="assets/css/navigation.css?v=20261220-footer-grid-credit-8";
  };
  const renderSharedChrome=()=>{
   addFavicon();
