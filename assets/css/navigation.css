@@ -122,3 +122,42 @@ main img,main video,main iframe{max-width:100%;height:auto}
 /* Footer credit spans the complete footer grid, centered on the site axis. */
 .bapbi-footer-inner>.bapbi-design-credit{grid-column:1/-1!important;grid-row:auto!important;justify-self:stretch!important;align-self:stretch!important;width:100%!important;max-width:none!important;margin:14px 0 0!important;padding:12px 0 16px!important;text-align:center!important;box-sizing:border-box!important}
 .bapbi-footer-inner>.bapbi-footer-bottom{grid-column:1/-1!important;width:100%!important;box-sizing:border-box!important}
+
+
+/* Refined shared footer: balanced columns, clear link groups, and compact legal row. */
+footer.bapbi-footer{border-top:5px solid #a8e500!important;background:linear-gradient(120deg,#041d3b 0%,#07386e 62%,#084b79 100%)!important}
+.bapbi-footer .bapbi-footer-inner{width:min(1240px,92%)!important;grid-template-columns:minmax(270px,1.25fr) minmax(390px,1.55fr) minmax(220px,.9fr)!important;column-gap:clamp(28px,4vw,64px)!important;row-gap:26px!important;padding:38px 0 16px!important;align-items:start!important}
+.bapbi-footer .bapbi-footer-brand{gap:16px!important;align-items:flex-start!important;min-width:0}
+.bapbi-footer .bapbi-footer-logo{width:84px!important;height:84px!important;flex-basis:84px!important}
+.bapbi-footer .bapbi-footer-name{font-size:1.08rem!important;line-height:1.24!important;margin:2px 0 10px!important}
+.bapbi-footer .bapbi-footer-tagline{font-size:.68rem!important;line-height:1.65!important;letter-spacing:.055em!important}
+.bapbi-footer .bapbi-footer-heading{margin:3px 0 14px!important;font-size:.82rem!important;letter-spacing:.09em!important}
+.bapbi-footer .bapbi-footer-links{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:0 22px!important}
+.bapbi-footer .bapbi-footer-links a{display:block;min-width:0;padding:7px 0 6px!important;border-bottom:1px solid #ffffff24!important;font-size:.88rem;line-height:1.3}
+.bapbi-footer .bapbi-footer-contact-links{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.bapbi-footer .bapbi-footer-contact-links li{margin:0;padding:0}
+.bapbi-footer .bapbi-footer-contact-links a{display:inline-block;font-size:.9rem;line-height:1.4}
+.bapbi-footer .bapbi-footer-bottom{grid-column:1/-1!important;display:grid!important;grid-template-columns:1fr auto;align-items:center;gap:12px 20px!important;margin-top:10px!important;padding-top:17px!important;border-top:1px solid #ffffff30!important;color:#d2e2ef!important;font-size:.76rem!important}
+.bapbi-footer .bapbi-footer-legal{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center}
+.bapbi-footer .bapbi-footer-legal a{font-size:.76rem;border:0;padding:0}
+.bapbi-footer .bapbi-footer-copyright{grid-column:1;grid-row:2}
+.bapbi-footer .bapbi-footer-motto{grid-column:2;grid-row:2;text-align:right;white-space:nowrap;color:#e3eff8}
+.bapbi-footer-inner>.bapbi-design-credit{margin:2px 0 0!important;padding:10px 0 3px!important;border-top:1px solid #ffffff1c!important;color:#a9c1d5!important;font-size:.74rem!important}
+.bapbi-footer .bapbi-design-credit a{color:#fff!important;font-weight:700;border:0!important}
+.bapbi-footer .bapbi-design-credit a:hover{color:#b9e900!important}
+@media(max-width:900px){
+ .bapbi-footer .bapbi-footer-inner{grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;column-gap:30px!important}
+ .bapbi-footer .bapbi-footer-brand{grid-column:1/-1}
+ .bapbi-footer .bapbi-footer-explore{grid-column:1}
+ .bapbi-footer .bapbi-footer-connect{grid-column:2}
+}
+@media(max-width:560px){
+ .bapbi-footer .bapbi-footer-inner{grid-template-columns:minmax(0,1fr)!important;gap:23px!important;padding:30px 0 14px!important}
+ .bapbi-footer .bapbi-footer-brand,.bapbi-footer .bapbi-footer-explore,.bapbi-footer .bapbi-footer-connect{grid-column:1!important}
+ .bapbi-footer .bapbi-footer-logo{width:72px!important;height:72px!important;flex-basis:72px!important}
+ .bapbi-footer .bapbi-footer-name{font-size:1rem!important}
+ .bapbi-footer .bapbi-footer-links{gap:0 16px!important}
+ .bapbi-footer .bapbi-footer-bottom{grid-template-columns:1fr!important;gap:9px!important}
+ .bapbi-footer .bapbi-footer-legal,.bapbi-footer .bapbi-footer-copyright,.bapbi-footer .bapbi-footer-motto{grid-column:1!important;grid-row:auto!important}
+ .bapbi-footer .bapbi-footer-motto{text-align:left!important;white-space:normal!important}
+}
