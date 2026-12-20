@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-20T07:11:58.073Z",
+  "updatedAt": "2026-12-20T07:13:43.065Z",
   "items": [
+    {
+      "id": "df73798",
+      "referenceNumber": 33,
+      "date": "2026-12-20T02:13:29-05:00",
+      "title": "Prevent homepage banner artwork from being cropped",
+      "summary": "A website design or functionality update was published.",
+      "links": []
+    },
     {
       "id": "6b20071",
       "referenceNumber": 32,
