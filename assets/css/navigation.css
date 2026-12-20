@@ -161,3 +161,34 @@ footer.bapbi-footer{border-top:5px solid #a8e500!important;background:linear-gra
  .bapbi-footer .bapbi-footer-legal,.bapbi-footer .bapbi-footer-copyright,.bapbi-footer .bapbi-footer-motto{grid-column:1!important;grid-row:auto!important}
  .bapbi-footer .bapbi-footer-motto{text-align:left!important;white-space:normal!important}
 }
+
+
+/* Homepage compatibility: neutralize index.css generic footer and nav rules. */
+footer.bapbi-footer{
+ display:block!important;
+ box-sizing:border-box!important;
+ width:100%!important;
+ margin:0!important;
+ padding:0!important;
+ text-align:left!important;
+}
+footer.bapbi-footer>.bapbi-footer-inner{ text-align:left!important; }
+footer.bapbi-footer nav.bapbi-footer-explore{
+ position:static!important;
+ display:block!important;
+ z-index:auto!important;
+ width:auto!important;
+ margin:0!important;
+ padding:0!important;
+ background:transparent!important;
+ color:inherit!important;
+ box-shadow:none!important;
+}
+footer.bapbi-footer nav.bapbi-footer-explore .bapbi-footer-links{display:grid!important}
+footer.bapbi-footer nav.bapbi-footer-explore a{
+ display:block!important;
+ color:#fff!important;
+ text-decoration:none!important;
+}
+footer.bapbi-footer .bapbi-footer-heading{color:#b9e900!important}
+footer.bapbi-footer .bapbi-footer-bottom{ text-align:left!important; }
