@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-20T02:44:48.885Z",
+  "updatedAt": "2026-12-20T02:48:20.344Z",
   "items": [
+    {
+      "id": "9fd4658",
+      "referenceNumber": 31,
+      "date": "2026-12-19T21:48:08-05:00",
+      "title": "Match News page styling to shared BAPBI visual system",
+      "summary": "A website design or functionality update was published.",
+      "links": []
+    },
     {
       "id": "2fdd544",
       "referenceNumber": 30,
