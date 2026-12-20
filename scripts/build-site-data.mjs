@@ -25,6 +25,10 @@ walk(root);
 pages.sort((a,b)=>a.title.localeCompare(b.title));
 fs.mkdirSync(path.join(root,"assets/data"),{recursive:true});
 fs.writeFileSync(path.join(root,"assets/data/search-index.json"),JSON.stringify({generatedAt:new Date().toISOString(),pages},null,2)+"\n");
+const siteUrl="https://brad-hobbswd.github.io/bapbi/";
+const sitemap=["<?xml version="1.0" encoding="UTF-8"?>","<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">",...pages.map(page=>"  <url><loc>"+siteUrl+page.url+"</loc></url>"),"</urlset>"].join("\n");
+fs.writeFileSync(path.join(root,"sitemap.xml"),sitemap+"\n");
+fs.writeFileSync(path.join(root,"robots.txt"),"User-agent: *\nAllow: /\nSitemap: "+siteUrl+"sitemap.xml\n");
 
 let changed=[];
 try{
