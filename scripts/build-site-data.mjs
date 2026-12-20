@@ -40,7 +40,8 @@ if(relevant.length){
  const date=execFileSync("git",["log","-1","--pretty=%cI"],{encoding:"utf8"}).trim()||new Date().toISOString();
  const pageChanges=relevant.filter(p=>p.endsWith(".html"));
  const linked=pageChanges.map(p=>({url:p,label:path.basename(p,".html").replace(/[-_]/g," ").replace(/\b\w/g,c=>c.toUpperCase())}));
- const entry={id:execFileSync("git",["rev-parse","--short","HEAD"],{encoding:"utf8"}).trim(),date,title:subject,summary:linked.length?("Published updates to "+linked.map(x=>x.label).join(", ")+"."):"A website design or functionality update was published.",links:linked.slice(0,8)};
+ const nextReference=prior.reduce((max,item)=>Math.max(max,Number(item.referenceNumber)||0),0)+1;
+ const entry={id:execFileSync("git",["rev-parse","--short","HEAD"],{encoding:"utf8"}).trim(),referenceNumber:nextReference,date,title:subject,summary:linked.length?("Published updates to "+linked.map(x=>x.label).join(", ")+"."):"A website design or functionality update was published.",links:linked.slice(0,8)};
  if(!prior.some(x=>x.id===entry.id)) prior.unshift(entry);
 }
 fs.writeFileSync(priorPath,JSON.stringify({updatedAt:new Date().toISOString(),items:prior.slice(0,60)},null,2)+"\n");
