@@ -1,6 +1,13 @@
 {
-  "updatedAt": "2026-12-20T01:14:51.308Z",
+  "updatedAt": "2026-12-20T01:16:10.182Z",
   "items": [
+    {
+      "id": "b13332b",
+      "date": "2026-12-19T20:16:00-05:00",
+      "title": "Use explicit CRLF line breaks in feedback email on mobile and desktop",
+      "summary": "A website design or functionality update was published.",
+      "links": []
+    },
     {
       "id": "e0b18e7",
       "date": "2026-12-19T20:14:40-05:00",
