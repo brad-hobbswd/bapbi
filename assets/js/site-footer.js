@@ -29,6 +29,39 @@
  };
  const renderSharedChrome=()=>{
   addFavicon();
+  // Shared discovery metadata and structured information for every BAPBI page.
+  const siteRoot="https://brad-hobbswd.github.io/bapbi/";
+  const pagePath=(location.pathname.split("/").pop()||"index.html").toLowerCase();
+  const keywordSets={
+   "index.html":"Bethesda Apostolic Pentecostal Bible Institute, BAPBI, Apostolic Pentecostal Bible school, oneness of God, one God revealed in Jesus Christ, biblical truth, Bible study, Christian discipleship, spiritual growth, Lexington Kentucky",
+   "beliefs.html":"oneness of God, one God, deity of Jesus Christ, Godhead, Apostolic doctrine, Deuteronomy 6:4, Isaiah 9:6, Colossians 2:9, Jesus name baptism, Holy Ghost, Christian holiness",
+   "apostolic-foundations.html":"Apostolic foundations, Apostolic doctrine, Acts 2:38, Acts 2:42, repentance, baptism in Jesus name, Holy Ghost, salvation, one God",
+   "curriculum.html":"Apostolic Bible institute curriculum, biblical education, Bible courses, oneness of God, Jesus Christ, Acts 2:37-42",
+   "courses.html":"Apostolic Bible courses, Bible study, spiritual authority, Christian education, biblical teaching",
+   "resources.html":"Bible study resources, Apostolic teaching, Jesus name, biblical doctrine, video lessons, study guides",
+   "student-portal.html":"BAPBI student portal, class recordings, weekly assignments, study guides, course materials",
+   "enrollment.html":"Apostolic Bible institute enrollment, Christian education admissions, BAPBI application",
+   "schedule.html":"BAPBI calendar, church schedule, Bible study, prayer, worship, Bethesda Tabernacle",
+   "contact.html":"contact BAPBI, Bethesda Apostolic Pentecostal Bible Institute, Lexington Kentucky"
+  };
+  const keywords=keywordSets[pagePath]||"Bethesda Apostolic Pentecostal Bible Institute, BAPBI, Apostolic faith, biblical teaching, Jesus Christ, Bible study, Christian growth";
+  let keywordMeta=document.querySelector('meta[name="keywords"]');
+  if(!keywordMeta){keywordMeta=document.createElement("meta");keywordMeta.name="keywords";document.head.append(keywordMeta);}
+  keywordMeta.content=keywords;
+  let canonical=document.querySelector('link[rel="canonical"]');
+  if(!canonical){canonical=document.createElement("link");canonical.rel="canonical";document.head.append(canonical);}
+  canonical.href=siteRoot+pagePath;
+  const description=document.querySelector('meta[name="description"]')?.content||document.title;
+  const graph=[{
+   "@context":"https://schema.org","@type":"EducationalOrganization","name":"Bethesda Apostolic Pentecostal Bible Institute","alternateName":"BAPBI","url":siteRoot,"description":"A church-based Apostolic Pentecostal Bible institute committed to biblical education, Apostolic teaching, discipleship, and preparation for Christian service.","parentOrganization":{"@type":"Church","name":"Bethesda Tabernacle","url":"https://www.mercyforyou.org/"},"areaServed":{"@type":"City","name":"Lexington","address":{"@type":"PostalAddress","addressLocality":"Lexington","addressRegion":"KY","addressCountry":"US"}},"knowsAbout":["Oneness of God","Jesus Christ","Apostolic Pentecostal doctrine","Biblical studies","Repentance","Baptism in the name of Jesus Christ","The Holy Ghost","Christian discipleship","Prayer","Christian living"]
+  },{
+   "@context":"https://schema.org","@type":"WebSite","name":"Bethesda Apostolic Pentecostal Bible Institute","url":siteRoot,"potentialAction":{"@type":"SearchAction","target":siteRoot+"?q={search_term_string}","query-input":"required name=search_term_string"}
+  },{
+   "@context":"https://schema.org","@type":"WebPage","name":document.title,"description":description,"url":siteRoot+pagePath,"isPartOf":{"@type":"WebSite","url":siteRoot}
+  }];
+  let structured=document.getElementById("bapbi-structured-data");
+  if(!structured){structured=document.createElement("script");structured.type="application/ld+json";structured.id="bapbi-structured-data";document.head.append(structured);}
+  structured.textContent=JSON.stringify(graph);
   addStyles();
   if(!document.querySelector('script[data-bapbi-search]')){const s=document.createElement("script");s.src="assets/js/search.js";s.defer=true;s.dataset.bapbiSearch="true";document.body.append(s);}
   // Make the BAPBI top banner a clean home link on every page.
