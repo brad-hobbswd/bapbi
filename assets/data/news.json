@@ -1,6 +1,13 @@
 {
-  "updatedAt": "2026-12-20T00:43:13.777Z",
+  "updatedAt": "2026-12-20T00:45:13.445Z",
   "items": [
+    {
+      "id": "ff806c3",
+      "date": "2026-12-19T19:45:01-05:00",
+      "title": "Improve desktop navigation spacing and readability",
+      "summary": "A website design or functionality update was published.",
+      "links": []
+    },
     {
       "id": "5871993",
       "date": "2026-12-19T19:43:02-05:00",
