@@ -91,9 +91,6 @@
   text-align:center;
 }
 @media (min-width:761px) and (max-width:1180px){
-  .section:has(.church-inner){
-    padding-block:clamp(38px,5vw,54px);
-  }
   .church-inner{
     max-width:100%;
     padding-inline:clamp(8px,1.5vw,18px);
